@@ -70,6 +70,8 @@ proc create_report { reportName command } {
   }
 }
 OPTRACE "synth_1" START { ROLLUP_AUTO }
+set_param chipscope.maxJobs 5
+set_param xicom.use_bs_reader 1
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7a100tcsg324-1
 
@@ -103,6 +105,8 @@ read_xdc C:/Users/akollj/Downloads/Nexys4DDR_Master.xdc
 set_property used_in_implementation false [get_files C:/Users/akollj/Downloads/Nexys4DDR_Master.xdc]
 
 set_param ips.enableIPCacheLiteLoad 1
+
+read_checkpoint -auto_incremental -incremental C:/Users/akollj/Desktop/HDL_labs/Multiplier/Multiplier.srcs/utils_1/imports/synth_1/multiplier.dcp
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }
