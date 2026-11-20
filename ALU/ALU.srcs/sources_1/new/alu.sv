@@ -31,12 +31,12 @@ module alu(
     logic carry_add, carry_sub;
     
 
-    adder ADD4(
-        .a (a),
+    adder ADD4 (
+        .a (a), 
         .b (b),
         .c_in (1'b0),
         .c_out (carry_add),
-        .s (add_r)
+	.s (add_r)
     );
 
     substractor SUB4(

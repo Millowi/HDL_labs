@@ -1,0 +1,2715 @@
+/*
+
+AMD Vivado v2023.1 (64-bit) [Major: 2023, Minor: 1]
+SW Build: 3865809 on Sun May  7 15:05:29 MDT 2023
+IP Build: 3864474 on Sun May  7 20:36:21 MDT 2023
+IP Build: 3864474 on Sun May  7 20:36:21 MDT 2023
+
+Process ID (PID): 4104
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Fri Nov 20 17:21:41 EET 2026
+Time zone: 	Eastern European Standard Time (Europe/Tallinn)
+
+OS: Windows 11
+OS Version: 10.0
+OS Architecture: amd64
+Available processors (cores): 20
+
+Screen size: 3840x2160
+Screen resolution (DPI): 150
+Available screens: 1
+Default font: family=Segoe UI,name=Segoe UI,style=plain,size=18
+Scale size: 27
+OS font scaling: 150%
+
+Java version: 	17.0.3 64-bit
+JavaFX version: 17.0.1
+Java home: 	C:/Xilinx/Vivado/2023.1/tps/win64/jre17.0.3_7
+Java executable: 	C:/Xilinx/Vivado/2023.1/tps/win64/jre17.0.3_7/bin/java.exe
+Java arguments: 	[-Dsun.java2d.pmoffscreen=false, -Dhttps.protocols=TLSv1,TLSv1.1,TLSv1.2, -Dsun.java2d.xrender=false, -Dsun.java2d.d3d=false, -Dsun.awt.nopixfmt=true, -Dsun.java2d.dpiaware=true, -Dsun.java2d.uiScale.enabled=false, -Dswing.aatext=true, -XX:-UsePerfData, -Djdk.map.althashing.threshold=512, -XX:StringTableSize=4072, -XX:+UseStringDeduplication, -XX:MaxGCPauseMillis=200, -XX:+ParallelRefProcEnabled, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.desktop/sun.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/java.awt.event=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.base/java.nio=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.table=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.desktop/sun.awt.shell=ALL-UNNAMED, --add-exports=java.base/sun.security.action=ALL-UNNAMED, --add-exports=java.desktop/sun.font=ALL-UNNAMED, -XX:NewSize=80m, -XX:MaxNewSize=80m, -Xms512m, -Xmx4072m, -Xss10m]
+Java initial memory (-Xms): 	512 MB
+Java maximum memory (-Xmx):	 3 GB
+
+User name: 	akollj
+User home directory: C:/Users/akollj
+User working directory: C:/Users/akollj/Desktop/HDL_labs/CPU
+User country: 	GB
+User language: 	en
+User locale: 	en_GB
+
+RDI_BASEROOT: C:/Xilinx/Vivado
+HDI_APPROOT: C:/Xilinx/Vivado/2023.1
+RDI_DATADIR: C:/Xilinx/SharedData/2023.1/data;C:/Xilinx/Vivado/2023.1/data
+RDI_BINDIR: C:/Xilinx/Vivado/2023.1/bin
+
+Vivado preferences file: C:/Users/akollj/AppData/Roaming/Xilinx/Vivado/2023.1/vivado.xml
+Vivado preferences directory: C:/Users/akollj/AppData/Roaming/Xilinx/Vivado/2023.1/
+Vivado layouts directory: C:/Users/akollj/AppData/Roaming/Xilinx/Vivado/2023.1/data/layouts
+PlanAhead jar file: 	C:/Xilinx/Vivado/2023.1/lib/classes/planAhead.jar
+Vivado log file: 	C:/Users/akollj/Desktop/HDL_labs/CPU/vivado.log
+Vivado journal file: 	C:/Users/akollj/Desktop/HDL_labs/CPU/vivado.jou
+Engine tmp dir: 	C:/Users/akollj/Desktop/HDL_labs/CPU/.Xil/Vivado-4104-ICT-50103K
+Non-Default Parameters:	[]
+
+Xilinx & AMD Environment Variables
+--------------------------------------------------------------------------------------------
+JAVA_HOME: C:\Program Files\Java\jdk-21
+RDI_APPROOT: C:/Xilinx/Vivado/2023.1
+RDI_ARGS:  -gui_launcher_event rodinguilauncherevent5528 "C:\Users\akollj\Desktop\HDL_labs\CPU\CPU.xpr"
+RDI_ARGS_FUNCTION: RDI_EXEC_DEFAULT
+RDI_BASEROOT: C:/Xilinx/Vivado
+RDI_BINDIR: C:/Xilinx/Vivado/2023.1/bin
+RDI_BINROOT: C:/Xilinx/Vivado/2023.1/bin
+RDI_BUILD: yes
+RDI_CHECK_PROG: True
+RDI_DATADIR: C:/Xilinx/SharedData/2023.1/data;C:/Xilinx/Vivado/2023.1/data
+RDI_INSTALLROOT: C:/Xilinx
+RDI_INSTALLVER: 2023.1
+RDI_INSTALLVERSION: 2023.1
+RDI_ISE_PLATFORM: nt64
+RDI_JAVACEFROOT: C:/Xilinx/Vivado/2023.1/tps/win64/java-cef-95.0.4638.69
+RDI_JAVAFXROOT: C:/Xilinx/Vivado/2023.1/tps/win64/javafx-sdk-17.0.1
+RDI_JAVAROOT: C:/Xilinx/Vivado/2023.1/tps/win64/jre17.0.3_7
+RDI_JAVA_VERSION: 17.0.3_7
+RDI_LIBDIR: C:/Xilinx/Vivado/2023.1/lib/win64.o
+RDI_MINGW_LIB: C:/Xilinx/Vivado/2023.1\tps\mingw\6.2.0\win64.o\nt\bin;C:/Xilinx/Vivado/2023.1\tps\mingw\6.2.0\win64.o\nt\libexec\gcc\x86_64-w64-mingw32\6.2.0
+RDI_OPT_EXT: .o
+RDI_PLATFORM: win64
+RDI_PREPEND_PATH: C:/Xilinx/Vivado/2023.1/ids_lite/ISE/bin/nt64;C:/Xilinx/Vivado/2023.1/ids_lite/ISE/lib/nt64
+RDI_PROG: C:/Xilinx/Vivado/2023.1/bin/unwrapped/win64.o/vivado.exe
+RDI_PROGNAME: vivado.exe
+RDI_PYTHON3: C:/Xilinx/Vivado/2023.1\tps\win64\python-3.8.3
+RDI_PYTHON3_VERSION: 3.8.3
+RDI_PYTHONHOME: C:/Xilinx/Vivado/2023.1\tps\win64\python-3.8.3
+RDI_PYTHONPATH: C:/Xilinx/Vivado/2023.1\tps\win64\python-3.8.3;C:/Xilinx/Vivado/2023.1\tps\win64\python-3.8.3\bin;C:/Xilinx/Vivado/2023.1\tps\win64\python-3.8.3\lib;C:/Xilinx/Vivado/2023.1\tps\win64\python-3.8.3\lib\site-packages
+RDI_PYTHON_LD_LIBPATH: C:/Xilinx/Vivado/2023.1\tps\win64\python-3.8.3\lib
+RDI_SESSION_INFO: C:\Users\akollj\Desktop\HDL_labs\CPU:ICT-50103K-20-11-2026_17-21-07.71
+RDI_SHARED_DATA: C:/Xilinx/SharedData/2023.1/data
+RDI_TPS_ROOT: C:/Xilinx/Vivado/2023.1/tps/win64
+RDI_USE_JDK17: True
+RDI_VERBOSE: False
+XILINX: C:/Xilinx/Vivado/2023.1/ids_lite/ISE
+XILINXD_LICENSE_FILE: 1700@kama.pld.ttu.ee
+XILINX_DSP: C:/Xilinx/Vivado/2023.1/ids_lite/ISE
+XILINX_HLS: C:/Xilinx/Vitis_HLS/2023.1
+XILINX_PLANAHEAD: C:/Xilinx/Vivado/2023.1
+XILINX_VIVADO: C:/Xilinx/Vivado/2023.1
+XILINX_VIVADO_HLS: C:/Xilinx/Vivado/2023.1
+_RDI_BINROOT: C:\Xilinx\Vivado\2023.1\bin
+_RDI_CWD: C:\Users\akollj\Desktop\HDL_labs\CPU
+
+
+GUI allocated memory:	512 MB
+GUI max memory:		4,072 MB
+Engine allocated memory: 1,820 MB
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// TclEventType: PROJECT_OPEN_DIALOG
+// Tcl Message: start_gui 
+// TclEventType: PROJECT_OPEN_DIALOG
+// [GUI Memory]: 131 MB (+134424kb) [00:00:14]
+// [Engine Memory]: 1,716 MB (+1648310kb) [00:00:14]
+// Opening Vivado Project: C:\Users\akollj\Desktop\HDL_labs\CPU\CPU.xpr. Version: Vivado v2023.1 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: FLOW_ADDED
+// Tcl Message: open_project C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.xpr 
+// HMemoryUtils.trashcanNow. Engine heap size: 1,885 MB. GUI used memory: 97 MB. Current time: 11/20/26, 5:21:42 PM EET
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 151 MB (+14158kb) [00:00:24]
+// [Engine Memory]: 2,082 MB (+292948kb) [00:00:24]
+// WARNING: HEventQueue.dispatchEvent() is taking  1574 ms.
+// Tcl Message: open_project C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.xpr 
+// Tcl Message: INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.gen/sources_1'. 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2023.1/data/ip'. 
+// Project name: CPU; location: C:/Users/akollj/Desktop/HDL_labs/CPU; part: xc7a100tcsg324-1
+// Tcl Message: open_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:10 . Memory (MB): peak = 2482.492 ; gain = 382.727 
+dismissDialog("Open Project"); // bq
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 0); // E
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 0); // E
+// [GUI Memory]: 178 MB (+20854kb) [00:00:28]
+// Tcl Message: update_compile_order -fileset sources_1 
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv)]", 1, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv)]", 1, true, false, false, false, false, true); // E - Double Click - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv)]", 1, true, false, false, false, true, false); // E - Popup Trigger - Node
+selectMenu(PAResourceCommand.PACommandNames_OPEN_FILE_WITH, "Open With"); // al
+selectMenuItem(RDIResourceCommand.RDICommands_DELETE, "Remove File from Project..."); // ao
+// Run Command: RDIResourceCommand.RDICommands_DELETE
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+dismissDialog("Remove Sources"); // V
+// Tcl Message: export_ip_user_files -of_objects  [get_files C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/alu.sv] -no_script -reset -force -quiet 
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: remove_files  C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/alu.sv 
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0, true, false, false, false, true, false); // E - Popup Trigger - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0, true, false, false, false, true, false); // E - Popup Trigger - Node
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // al
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // al
+selectMenuItem(PAResourceQtoS.SrcMenu_REFRESH_HIERARCHY, "Refresh Hierarchy"); // ao
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, adder (adder.sv)]", 1, true); // E - Node
+// Elapsed Time for: 'L.f': 20s
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, xor4 (xor4.sv)]", 8, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, adder (adder.sv)]", 1, true, true, false, false, false, false); // E - Shift Key - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, adder (adder.sv)]", 1, true, false, false, false, true, false); // E - Popup Trigger - Node
+selectMenu(PAResourceCommand.PACommandNames_OPEN_FILE_WITH, "Open With"); // al
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // al
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // al
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // al
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // al
+selectMenuItem(RDIResourceCommand.RDICommands_DELETE, "Remove File from Project..."); // ao
+// Run Command: RDIResourceCommand.RDICommands_DELETE
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+dismissDialog("Remove Sources"); // V
+// Tcl Message: export_ip_user_files -of_objects  [get_files C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/adder.sv] -no_script -reset -force -quiet 
+// Tcl Message: export_ip_user_files -of_objects  [get_files C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/substractor.sv] -no_script -reset -force -quiet 
+// Tcl Message: export_ip_user_files -of_objects  [get_files C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/and4.sv] -no_script -reset -force -quiet 
+// Tcl Message: export_ip_user_files -of_objects  [get_files C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/inv4.sv] -no_script -reset -force -quiet 
+// Tcl Message: export_ip_user_files -of_objects  [get_files C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/or4.sv] -no_script -reset -force -quiet 
+// Tcl Message: export_ip_user_files -of_objects  [get_files C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/shl4.sv] -no_script -reset -force -quiet 
+// Tcl Message: export_ip_user_files -of_objects  [get_files C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/shr4.sv] -no_script -reset -force -quiet 
+// Tcl Message: export_ip_user_files -of_objects  [get_files C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/xor4.sv] -no_script -reset -force -quiet 
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: remove_files  {C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/adder.sv C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/substractor.sv C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/and4.sv C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/inv4.sv C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/or4.sv C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/shl4.sv C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/shr4.sv C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/xor4.sv} 
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0, true, false, false, false, true, false); // E - Popup Trigger - Node
+selectButton(PAResourceCommand.PACommandNames_ADD_SOURCES, "Sources_add_sources"); // B
+// Run Command: PAResourceCommand.PACommandNames_ADD_SOURCES
+selectButton("NEXT", "Next >"); // JButton
+// Elapsed Time for: 'L.f': 28s
+selectButton(PAResourceQtoS.SrcChooserPanel_ADD_HDL_AND_NETLIST_FILES_TO_YOUR_PROJECT, "Add Files"); // a
+// [Engine Memory]: 2,196 MB (+10771kb) [00:00:54]
+// Elapsed Time for: 'L.f': 30s
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+dismissFileChooser();
+selectButton(PAResourceQtoS.SrcChooserPanel_CREATE_FILE, "Create File"); // a
+// Elapsed Time for: 'L.f': 32s
+setText(PAResourceAtoD.CreateSrcFileDialog_FILE_NAME, "123"); // Q
+selectComboBox(PAResourceAtoD.CreateSrcFileDialog_FILE_TYPE, "SystemVerilog", 2); // bd
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 34s
+// Tcl Message: update_compile_order -fileset sources_1 
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+// Tcl Command: 'file mkdir C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new'
+dismissDialog("Create Source File"); // m
+// Tcl Message: file mkdir C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new 
+selectButton(PAResourceQtoS.SrcChooserPanel_CREATE_FILE, "Create File"); // a
+dismissDialog("Create Source File"); // m
+selectButton("FINISH", "Finish"); // JButton
+// 'f' command handler elapsed time: 12 seconds
+dismissDialog("Add Sources"); // c
+// Tcl Message: close [ open C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/123.sv w ] 
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: add_files C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/123.sv 
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+// TclEventType: FILE_SET_CHANGE
+selectButton("OptionPane.button", "Yes"); // JButton
+dismissDialog("Define Module"); // p
+// Elapsed Time for: 'L.f': 42s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, full_adder (full_adder.sv)]", 1, true); // E - Node
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 44s
+// Tcl Message: update_compile_order -fileset sources_1 
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Syntax Error Files]", 1, true, false, false, false, false, true); // E - Double Click - Node
+// HMemoryUtils.trashcanNow. Engine heap size: 2,201 MB. GUI used memory: 103 MB. Current time: 11/20/26, 5:22:32 PM EET
+// Elapsed Time for: 'L.f': 46s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, full_adder (full_adder.sv)]", 4, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, full_adder (full_adder.sv)]", 4, true, false, false, false, false, true); // E - Double Click - Node
+// Elapsed Time for: 'L.f': 48s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Syntax Error Files]", 1, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Syntax Error Files, 123.sv]", 2, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Syntax Error Files, 123.sv]", 2, false, false, false, false, false, true); // E - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, full_adder (full_adder.sv)]", 4, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, full_adder (full_adder.sv)]", 4, true, false, false, false, true, false); // E - Popup Trigger - Node
+selectMenu(PAResourceCommand.PACommandNames_OPEN_FILE_WITH, "Open With"); // al
+selectMenuItem(RDIResourceCommand.RDICommands_DELETE, "Remove File from Project..."); // ao
+// Run Command: RDIResourceCommand.RDICommands_DELETE
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+dismissDialog("Remove Sources"); // V
+// Tcl Message: export_ip_user_files -of_objects  [get_files C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/full_adder.sv] -no_script -reset -force -quiet 
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: remove_files  C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/full_adder.sv 
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Non-module Files]", 3); // E
+// Elapsed Time for: 'L.f': 56s
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Non-module Files]", 3); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Syntax Error Files, 123.sv]", 2, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Syntax Error Files, 123.sv]", 2, false, false, false, false, false, true); // E - Double Click
+// Elapsed Time for: 'L.f': 58s
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+selectCodeEditor("123.sv", 189, 653); // ad
+// Elapsed Time for: 'L.f': 01m:00s
+// Elapsed Time for: 'L.f': 01m:02s
+// Elapsed time: 12 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0, true, false, false, false, true, false); // E - Popup Trigger - Node
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // al
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // al
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, half_adder (half_adder.sv)]", 4, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, half_adder (half_adder.sv)]", 4, false, false, false, false, true, false); // E - Popup Trigger
+selectMenu(PAResourceCommand.PACommandNames_OPEN_FILE_WITH, "Open With"); // al
+selectMenuItem(RDIResourceCommand.RDICommands_DELETE, "Remove File from Project..."); // ao
+// Run Command: RDIResourceCommand.RDICommands_DELETE
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+dismissDialog("Remove Sources"); // V
+// Tcl Message: export_ip_user_files -of_objects  [get_files C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/half_adder.sv] -no_script -reset -force -quiet 
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: remove_files  C:/Users/akollj/Desktop/HDL_labs/ALU/ALU.srcs/sources_1/new/half_adder.sv 
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Syntax Error Files, 123.sv]", 2, false); // E
+// Elapsed Time for: 'L.f': 01m:20s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Syntax Error Files, 123.sv]", 2, false, false, false, false, true, false); // E - Popup Trigger
+selectMenu(PAResourceCommand.PACommandNames_OPEN_FILE_WITH, "Open With"); // al
+selectMenuItem(RDIResourceCommand.RDICommands_DELETE, "Remove File from Project..."); // ao
+// Run Command: RDIResourceCommand.RDICommands_DELETE
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+dismissDialog("Remove Sources"); // V
+// Tcl Message: export_ip_user_files -of_objects  [get_files C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/123.sv] -no_script -reset -force -quiet 
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: remove_files  C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/123.sv 
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0, true, false, false, false, true, false); // E - Popup Trigger - Node
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // al
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // al
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // al
+selectButton(PAResourceCommand.PACommandNames_ADD_SOURCES, "Sources_add_sources"); // B
+// Run Command: PAResourceCommand.PACommandNames_ADD_SOURCES
+// Elapsed Time for: 'L.f': 01m:26s
+selectButton("NEXT", "Next >"); // JButton
+// Elapsed Time for: 'L.f': 01m:28s
+// TclEventType: FILE_SET_CHANGE
+selectButton(PAResourceQtoS.SrcChooserPanel_ADD_HDL_AND_NETLIST_FILES_TO_YOUR_PROJECT, "Add Files"); // a
+// Elapsed time: 19 seconds
+String[] filenames31467 = {"C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/adder.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/alu.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/and4.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/full_adder.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/half_adder.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/inv4.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/or4.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/shl4.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/shr4.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/substractor.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/xor4.sv"};
+setFileChooser(filenames31467);
+// 'f' command handler elapsed time: 27 seconds
+dismissDialog("Add Sources"); // c
+// Elapsed time: 45 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0, false, false, false, false, true, false); // E - Popup Trigger
+selectButton(PAResourceCommand.PACommandNames_ADD_SOURCES, "Sources_add_sources"); // B
+// Run Command: PAResourceCommand.PACommandNames_ADD_SOURCES
+selectButton("NEXT", "Next >"); // JButton
+selectButton(PAResourceQtoS.SrcChooserPanel_ADD_HDL_AND_NETLIST_FILES_TO_YOUR_PROJECT, "Add Files"); // a
+String[] filenames16706 = {"C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/adder.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/alu.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/and8.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/full_adder.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/half_adder.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/inv8.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/or8.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/shl8.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/shr8.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/substractor.sv", "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/xor8.sv"};
+setFileChooser(filenames16706);
+selectButton("FINISH", "Finish"); // JButton
+// 'f' command handler elapsed time: 6 seconds
+dismissDialog("Add Sources"); // c
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 02m:46s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 02m:48s
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed Time for: 'L.f': 02m:50s
+// Elapsed Time for: 'L.f': 02m:52s
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv)]", 1, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv)]", 1, true, false, false, false, false, true); // E - Double Click - Node
+// Elapsed Time for: 'L.f': 02m:54s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 02m:56s
+// Tcl Message: update_compile_order -fileset sources_1 
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), ADD4 : adder (adder.sv)]", 2, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), ADD4 : adder (adder.sv)]", 2, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), ADD4 : adder (adder.sv)]", 2, true, false, false, false, false, true); // E - Double Click - Node
+// Elapsed Time for: 'L.f': 02m:58s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), AND4 : and4 (and8.sv)]", 8, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), AND4 : and4 (and8.sv)]", 8, false, false, false, false, false, true); // E - Double Click
+// Elapsed Time for: 'L.f': 03m:00s
+selectCodeEditor("and8.sv", 130, 587); // ad
+selectCodeEditor("and8.sv", 240, 748); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 03m:08s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), AND4 : and4 (and8.sv)]", 8, false); // E
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 03m:10s
+// Tcl Message: update_compile_order -fileset sources_1 
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), OR4 : or4 (or8.sv)]", 9, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), OR4 : or4 (or8.sv)]", 9, false, false, false, false, false, true); // E - Double Click
+// Elapsed Time for: 'L.f': 03m:12s
+selectCodeEditor("or8.sv", 103, 568); // ad
+// Elapsed Time for: 'L.f': 03m:14s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), XOR4 : xor4 (xor8.sv)]", 10, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), XOR4 : xor4 (xor8.sv)]", 10, false, false, false, false, false, true); // E - Double Click
+selectCodeEditor("xor8.sv", 116, 557); // ad
+// Elapsed Time for: 'L.f': 03m:20s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 03m:22s
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed Time for: 'L.f': 03m:24s
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), INV4 : inv4 (inv8.sv)]", 11, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), INV4 : inv4 (inv8.sv)]", 11, false, false, false, false, false, true); // E - Double Click
+// Elapsed Time for: 'L.f': 03m:26s
+selectCodeEditor("inv8.sv", 123, 567); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 03m:28s
+// Tcl Message: update_compile_order -fileset sources_1 
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 03m:30s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHL4 : shl4 (shl8.sv)]", 12, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHL4 : shl4 (shl8.sv)]", 12, false, false, false, false, false, true); // E - Double Click
+selectCodeEditor("shl8.sv", 103, 576); // ad
+selectCodeEditor("shl8.sv", 112, 556); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 03m:32s
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed Time for: 'L.f': 03m:34s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 03m:36s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHR4 : shr4 (shr8.sv)]", 13, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHR4 : shr4 (shr8.sv)]", 13, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHR4 : shr4 (shr8.sv)]", 13, false, false, false, false, false, true); // E - Double Click
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 03m:38s
+// Tcl Message: update_compile_order -fileset sources_1 
+selectCodeEditor("shr8.sv", 118, 557); // ad
+// Elapsed Time for: 'L.f': 03m:40s
+selectCodeEditor("shr8.sv", 716, 493); // ad
+// Elapsed Time for: 'L.f': 03m:42s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+selectCodeEditor("shr8.sv", 378, 741); // ad
+// Elapsed Time for: 'L.f': 03m:44s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 03m:46s
+// Tcl Message: update_compile_order -fileset sources_1 
+selectCodeEditor("alu.sv", 209, 659); // ad
+// Elapsed Time for: 'L.f': 03m:48s
+selectCodeEditor("alu.sv", 90, 855); // ad
+// Elapsed Time for: 'L.f': 03m:50s
+selectCodeEditor("alu.sv", 77, 1013); // ad
+selectCodeEditor("alu.sv", 108, 1009); // ad
+selectCodeEditor("alu.sv", 91, 1169); // ad
+selectCodeEditor("alu.sv", 73, 944); // ad
+selectCodeEditor("alu.sv", 88, 1066); // ad
+selectCodeEditor("alu.sv", 78, 1190); // ad
+selectCodeEditor("alu.sv", 453, 846); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 04m:10s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 04m:12s
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed Time for: 'L.f': 04m:14s
+// Elapsed Time for: 'L.f': 04m:16s
+closeView(PAResourceOtoP.PAViews_CODE, "Code"); // F
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 2); // o
+closeView(PAResourceOtoP.PAViews_CODE, "Code"); // F
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), ADD4 : adder (adder.sv)]", 2, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), ADD4 : adder (adder.sv)]", 2, true, false, false, false, false, true); // E - Double Click - Node
+selectCodeEditor("adder.sv", 623, 1155); // ad
+// Elapsed time: 34 seconds
+selectCodeEditor("adder.sv", 1584, 79); // ad
+typeControlKey((HResource) null, "adder.sv", 'v'); // ad
+selectCodeEditor("adder.sv", 740, 809); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 05m:06s
+selectCodeEditor("adder.sv", 617, 885); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 05m:08s
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed Time for: 'L.f': 05m:10s
+selectCodeEditor("adder.sv", 198, 563); // ad
+selectCodeEditor("adder.sv", 198, 563, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "adder.sv", 'c'); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+// Elapsed Time for: 'L.f': 05m:12s
+selectCodeEditor("alu.sv", 79, 551); // ad
+selectCodeEditor("alu.sv", 79, 551, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 59, 526); // ad
+selectCodeEditor("alu.sv", 59, 526, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 411, 580); // ad
+selectCodeEditor("alu.sv", 387, 641); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 05m:16s
+selectCodeEditor("alu.sv", 102, 863); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 05m:18s
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed Time for: 'L.f': 05m:20s
+// Elapsed Time for: 'L.f': 05m:22s
+// Elapsed time: 17 seconds
+selectCodeEditor("alu.sv", 905, 773); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 2); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+selectCodeEditor("alu.sv", 559, 759); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 05m:38s
+// Elapsed Time for: 'L.f': 05m:40s
+selectCodeEditor("alu.sv", 297, 841); // ad
+selectCodeEditor("alu.sv", 210, 1038); // ad
+selectCodeEditor("alu.sv", 340, 1046); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 05m:50s
+// Elapsed Time for: 'L.f': 05m:52s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 2); // o
+selectCodeEditor("adder.sv", 282, 592); // ad
+selectCodeEditor("adder.sv", 268, 599); // ad
+selectCodeEditor("adder.sv", 270, 588); // ad
+selectCodeEditor("adder.sv", 481, 596); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 06m:02s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+selectCodeEditor("alu.sv", 252, 839); // ad
+selectCodeEditor("alu.sv", 242, 843); // ad
+// Elapsed Time for: 'L.f': 06m:04s
+selectCodeEditor("alu.sv", 1553, 534); // ad
+selectCodeEditor("alu.sv", 241, 848); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 277, 836); // ad
+selectCodeEditor("alu.sv", 554, 915); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+selectCodeEditor("alu.sv", 102, 988); // ad
+// Elapsed Time for: 'L.f': 06m:22s
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+// Elapsed Time for: 'L.f': 06m:24s
+selectCodeEditor("alu.sv", 186, 955); // ad
+selectCodeEditor("alu.sv", 118, 986); // ad
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 120, 1152); // ad
+selectCodeEditor("alu.sv", 85, 1184); // ad
+selectCodeEditor("alu.sv", 178, 1130); // ad
+selectCodeEditor("alu.sv", 134, 1185); // ad
+selectCodeEditor("alu.sv", 345, 1096); // ad
+selectCodeEditor("alu.sv", 342, 981); // ad
+selectCodeEditor("alu.sv", 172, 901); // ad
+selectCodeEditor("alu.sv", 134, 958); // ad
+selectCodeEditor("alu.sv", 303, 931); // ad
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+selectCodeEditor("alu.sv", 303, 931, false, true, false, false, false); // ad - Control Key
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+selectCodeEditor("alu.sv", 204, 655); // ad
+selectCodeEditor("alu.sv", 204, 655, false, false, false, false, true); // ad - Double Click
+// Elapsed time: 26 seconds
+selectCodeEditor("alu.sv", 206, 345); // ad
+selectCodeEditor("alu.sv", 206, 345, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 211, 560); // ad
+selectCodeEditor("alu.sv", 211, 560, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 155, 535); // ad
+selectCodeEditor("alu.sv", 155, 535, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 300, 604); // ad
+selectCodeEditor("alu.sv", 197, 733); // ad
+selectCodeEditor("alu.sv", 197, 733, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 171, 757); // ad
+selectCodeEditor("alu.sv", 171, 757, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 443, 739); // ad
+selectCodeEditor("alu.sv", 108, 768); // ad
+selectCodeEditor("alu.sv", 111, 747); // ad
+selectCodeEditor("alu.sv", 102, 791); // ad
+selectCodeEditor("alu.sv", 102, 791, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 129, 805); // ad
+selectCodeEditor("alu.sv", 121, 793); // ad
+selectCodeEditor("alu.sv", 297, 657); // ad
+selectCodeEditor("alu.sv", 377, 701); // ad
+selectCodeEditor("alu.sv", 244, 666); // ad
+// HMemoryUtils.trashcanNow. Engine heap size: 2,222 MB. GUI used memory: 109 MB. Current time: 11/20/26, 5:29:42 PM EET
+// Elapsed time: 26 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 2); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 280, 672); // ad
+selectCodeEditor("alu.sv", 335, 677); // ad
+selectCodeEditor("alu.sv", 350, 671); // ad
+selectCodeEditor("alu.sv", 452, 736); // ad
+selectCodeEditor("alu.sv", 160, 860); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 203, 868); // ad
+// Elapsed time: 12 seconds
+selectCodeEditor("alu.sv", 264, 862); // ad
+selectCodeEditor("alu.sv", 336, 968); // ad
+selectCodeEditor("alu.sv", 103, 696); // ad
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 103, 885); // ad
+selectCodeEditor("alu.sv", 286, 993); // ad
+selectCodeEditor("alu.sv", 212, 759); // ad
+// Elapsed time: 36 seconds
+selectCodeEditor("alu.sv", 331, 815); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 09m:30s
+// Elapsed Time for: 'L.f': 09m:32s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 2); // o
+selectCodeEditor("adder.sv", 309, 522); // ad
+selectCodeEditor("adder.sv", 314, 724); // ad
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SUB8 : substractor (substractor.sv)]", 3, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SUB8 : substractor (substractor.sv)]", 3, true, false, false, false, false, true); // E - Double Click - Node
+selectCodeEditor("substractor.sv", 258, 535); // ad
+selectCodeEditor("substractor.sv", 344, 545); // ad
+selectCodeEditor("substractor.sv", 232, 538); // ad
+selectCodeEditor("substractor.sv", 270, 553); // ad
+selectCodeEditor("substractor.sv", 141, 542); // ad
+selectCodeEditor("substractor.sv", 240, 539); // ad
+selectCodeEditor("substractor.sv", 232, 523); // ad
+selectCodeEditor("substractor.sv", 250, 531); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 2); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+selectCodeEditor("alu.sv", 419, 1002); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 2); // o
+selectCodeEditor("adder.sv", 483, 796); // ad
+typeControlKey((HResource) null, "adder.sv", 'c'); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "substractor.sv", 3); // o
+typeControlKey((HResource) null, "substractor.sv", 'v'); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 2); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+selectCodeEditor("alu.sv", 262, 1092); // ad
+selectCodeEditor("alu.sv", 160, 1040); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "substractor.sv", 3); // o
+selectCodeEditor("substractor.sv", 327, 723); // ad
+selectCodeEditor("substractor.sv", 307, 799); // ad
+selectCodeEditor("substractor.sv", 339, 776); // ad
+selectCodeEditor("substractor.sv", 356, 770); // ad
+typeControlKey((HResource) null, "substractor.sv", 'v'); // ad
+selectCodeEditor("substractor.sv", 421, 840); // ad
+selectCodeEditor("substractor.sv", 209, 839); // ad
+selectCodeEditor("substractor.sv", 242, 938); // ad
+selectCodeEditor("substractor.sv", 261, 1011); // ad
+selectCodeEditor("substractor.sv", 124, 841); // ad
+selectCodeEditor("substractor.sv", 124, 841, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("substractor.sv", 134, 855); // ad
+selectCodeEditor("substractor.sv", 151, 842); // ad
+typeControlKey((HResource) null, "substractor.sv", 'c'); // ad
+selectCodeEditor("substractor.sv", 130, 845); // ad
+selectCodeEditor("substractor.sv", 181, 783); // ad
+selectCodeEditor("substractor.sv", 116, 967); // ad
+selectCodeEditor("substractor.sv", 212, 980); // ad
+selectCodeEditor("substractor.sv", 549, 992); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 10m:42s
+selectCodeEditor("substractor.sv", 203, 617); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 10m:44s
+// Tcl Message: update_compile_order -fileset sources_1 
+typeControlKey((HResource) null, "substractor.sv", 'c'); // ad
+selectCodeEditor("substractor.sv", 126, 795); // ad
+typeControlKey((HResource) null, "substractor.sv", 'v'); // ad
+selectCodeEditor("substractor.sv", 366, 820); // ad
+// Elapsed Time for: 'L.f': 10m:46s
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// Elapsed Time for: 'L.f': 10m:48s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+selectCodeEditor("alu.sv", 617, 708); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+selectCodeEditor("alu.sv", 351, 908); // ad
+// Elapsed Time for: 'L.f': 10m:50s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "substractor.sv", 3); // o
+// [GUI Memory]: 189 MB (+1643kb) [00:11:16]
+// Elapsed Time for: 'L.f': 10m:52s
+selectCodeEditor("substractor.sv", 582, 871); // ad
+selectCodeEditor("substractor.sv", 421, 1195); // ad
+selectCodeEditor("substractor.sv", 406, 193); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 11m:00s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 2); // o
+selectCodeEditor("adder.sv", 922, 622); // ad
+// Elapsed Time for: 'L.f': 11m:02s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+selectCodeEditor("alu.sv", 601, 985); // ad
+selectCodeEditor("alu.sv", 108, 1039); // ad
+// Elapsed time: 424 seconds
+selectCodeEditor("alu.sv", 961, 1188); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 611, 1054); // ad
+selectCodeEditor("alu.sv", 206, 1196); // ad
+selectCodeEditor("alu.sv", 247, 1211); // ad
+selectCodeEditor("alu.sv", 184, 1208); // ad
+typeControlKey(null, null, 'z');
+selectCodeEditor("alu.sv", 127, 1209); // ad
+selectCodeEditor("alu.sv", 214, 1192); // ad
+selectCodeEditor("alu.sv", 313, 1199); // ad
+selectCodeEditor("alu.sv", 306, 964); // ad
+selectCodeEditor("alu.sv", 331, 900); // ad
+selectCodeEditor("alu.sv", 189, 470); // ad
+selectCodeEditor("alu.sv", 201, 477); // ad
+selectCodeEditor("alu.sv", 203, 464); // ad
+selectCodeEditor("alu.sv", 416, 669); // ad
+selectCodeEditor("alu.sv", 416, 636); // ad
+// Elapsed time: 190 seconds
+selectCodeEditor("alu.sv", 157, 692); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 128, 1043); // ad
+selectCodeEditor("alu.sv", 128, 1043, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 830, 320); // ad
+selectCodeEditor("alu.sv", 830, 320, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 901, 381); // ad
+selectCodeEditor("alu.sv", 1, 313); // ad
+// Elapsed time: 24 seconds
+selectCodeEditor("alu.sv", 350, 613); // ad
+selectCodeEditor("alu.sv", 350, 613, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 456, 621); // ad
+selectCodeEditor("alu.sv", 456, 621, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 527, 612); // ad
+selectCodeEditor("alu.sv", 527, 612, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 679, 610); // ad
+selectCodeEditor("alu.sv", 679, 610, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 750, 620); // ad
+selectCodeEditor("alu.sv", 750, 620, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 274, 611); // ad
+selectCodeEditor("alu.sv", 530, 692); // ad
+selectCodeEditor("alu.sv", 940, 620); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+selectCodeEditor("alu.sv", 912, 724); // ad
+// Elapsed Time for: 'L.f': 22m:54s
+// Elapsed Time for: 'L.f': 22m:56s
+selectCodeEditor("alu.sv", 1102, 891); // ad
+selectCodeEditor("alu.sv", 160, 854); // ad
+selectCodeEditor("alu.sv", 160, 854, false, false, false, false, true); // ad - Double Click
+// Elapsed time: 10 seconds
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+selectCodeEditor("alu.sv", 827, 465); // ad
+selectCodeEditor("alu.sv", 495, 566); // ad
+// Elapsed time: 100 seconds
+selectCodeEditor("alu.sv", 404, 985); // ad
+selectCodeEditor("alu.sv", 216, 883); // ad
+selectCodeEditor("alu.sv", 202, 801); // ad
+selectCodeEditor("alu.sv", 202, 801, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 264, 978); // ad
+selectCodeEditor("alu.sv", 295, 815); // ad
+selectCodeEditor("alu.sv", 389, 943); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 25m:40s
+// Elapsed Time for: 'L.f': 25m:42s
+// Elapsed time: 29 seconds
+selectCodeEditor("alu.sv", 199, 889); // ad
+selectCodeEditor("alu.sv", 199, 889, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 202, 378); // ad
+selectCodeEditor("alu.sv", 202, 378, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 144, 398); // ad
+selectCodeEditor("alu.sv", 127, 362); // ad
+typeControlKey(null, null, 'z');
+selectCodeEditor("alu.sv", 131, 364); // ad
+selectCodeEditor("alu.sv", 132, 339); // ad
+selectCodeEditor("alu.sv", 371, 371); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 26m:20s
+selectCodeEditor("alu.sv", 473, 1140); // ad
+// Elapsed Time for: 'L.f': 26m:22s
+selectCodeEditor("alu.sv", 1157, 1134); // ad
+selectCodeEditor("alu.sv", 456, 1067); // ad
+selectCodeEditor("alu.sv", 434, 1068); // ad
+selectCodeEditor("alu.sv", 434, 1068, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 426, 1030); // ad
+selectCodeEditor("alu.sv", 426, 1012); // ad
+selectCodeEditor("alu.sv", 426, 1012, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 425, 1067); // ad
+selectCodeEditor("alu.sv", 425, 1067, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 501, 1067); // ad
+selectCodeEditor("alu.sv", 501, 1067, false, false, false, false, true); // ad - Double Click
+// Elapsed time: 27 seconds
+selectCodeEditor("alu.sv", 329, 969); // ad
+selectCodeEditor("alu.sv", 418, 1169); // ad
+selectCodeEditor("alu.sv", 594, 1189); // ad
+// Elapsed time: 25 seconds
+selectCodeEditor("alu.sv", 421, 861); // ad
+selectCodeEditor("alu.sv", 532, 867); // ad
+selectCodeEditor("alu.sv", 590, 889); // ad
+selectCodeEditor("alu.sv", 885, 903); // ad
+// Elapsed time: 21 seconds
+selectCodeEditor("alu.sv", 586, 887); // ad
+// Elapsed time: 13 seconds
+selectCodeEditor("alu.sv", 167, 575); // ad
+selectCodeEditor("alu.sv", 219, 553); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 337, 652); // ad
+selectCodeEditor("alu.sv", 199, 610); // ad
+selectCodeEditor("alu.sv", 134, 636); // ad
+selectCodeEditor("alu.sv", 132, 662); // ad
+selectCodeEditor("alu.sv", 309, 584); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 2); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+selectCodeEditor("alu.sv", 41, 613); // ad
+selectCodeEditor("alu.sv", 181, 719); // ad
+selectCodeEditor("alu.sv", 140, 694); // ad
+selectCodeEditor("alu.sv", 379, 644); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 28m:48s
+selectCodeEditor("alu.sv", 304, 864); // ad
+// Elapsed Time for: 'L.f': 28m:50s
+selectCodeEditor("alu.sv", 529, 1122); // ad
+selectCodeEditor("alu.sv", 441, 869); // ad
+selectCodeEditor("alu.sv", 389, 916); // ad
+// Elapsed time: 42 seconds
+selectCodeEditor("alu.sv", 732, 614); // ad
+selectCodeEditor("alu.sv", 732, 614, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 775, 627); // ad
+selectCodeEditor("alu.sv", 763, 616); // ad
+selectCodeEditor("alu.sv", 715, 599); // ad
+selectCodeEditor("alu.sv", 731, 616); // ad
+selectCodeEditor("alu.sv", 731, 616, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 731, 616); // ad
+selectCodeEditor("alu.sv", 766, 717); // ad
+selectCodeEditor("alu.sv", 713, 614); // ad
+selectCodeEditor("alu.sv", 713, 614, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 800, 608); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 157, 475); // ad
+selectCodeEditor("alu.sv", 155, 463); // ad
+selectCodeEditor("alu.sv", 265, 480); // ad
+selectCodeEditor("alu.sv", 268, 462); // ad
+// Elapsed time: 69 seconds
+selectCodeEditor("alu.sv", 115, 472); // ad
+selectCodeEditor("alu.sv", 114, 367); // ad
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 115, 464); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 368, 459); // ad
+// Elapsed time: 17 seconds
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+selectCodeEditor("alu.sv", 583, 501); // ad
+selectCodeEditor("alu.sv", 427, 1082); // ad
+selectCodeEditor("alu.sv", 486, 1141); // ad
+selectCodeEditor("alu.sv", 768, 964); // ad
+selectCodeEditor("alu.sv", 478, 1109); // ad
+selectCodeEditor("alu.sv", 435, 989); // ad
+// Elapsed time: 19 seconds
+selectCodeEditor("alu.sv", 215, 453); // ad
+selectCodeEditor("alu.sv", 215, 453, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 151, 232); // ad
+selectCodeEditor("alu.sv", 151, 232, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 194, 519); // ad
+selectCodeEditor("alu.sv", 194, 519, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 541, 589); // ad
+selectCodeEditor("alu.sv", 250, 481); // ad
+selectCodeEditor("alu.sv", 323, 497); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 177, 516); // ad
+selectCodeEditor("alu.sv", 487, 518); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+selectCodeEditor("alu.sv", 374, 464); // ad
+selectCodeEditor("alu.sv", 373, 491); // ad
+// Elapsed Time for: 'L.f': 32m:35s
+selectCodeEditor("alu.sv", 352, 509); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 32m:37s
+// Elapsed Time for: 'L.f': 32m:39s
+// Elapsed time: 53 seconds
+selectCodeEditor("alu.sv", 203, 489); // ad
+selectCodeEditor("alu.sv", 203, 489, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 433, 848); // ad
+selectCodeEditor("alu.sv", 433, 848, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 433, 991); // ad
+selectCodeEditor("alu.sv", 433, 991, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 450, 994); // ad
+selectCodeEditor("alu.sv", 685, 1024); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 33m:39s
+// Elapsed Time for: 'L.f': 33m:41s
+// Elapsed time: 10 seconds
+selectCodeEditor("alu.sv", 187, 791); // ad
+selectCodeEditor("alu.sv", 187, 791, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 476, 805); // ad
+// Elapsed time: 12 seconds
+selectCodeEditor("alu.sv", 816, 842); // ad
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 533, 823); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 296, 896); // ad
+selectCodeEditor("alu.sv", 296, 896, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 293, 930); // ad
+selectCodeEditor("alu.sv", 188, 840); // ad
+selectCodeEditor("alu.sv", 188, 840, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 348, 615); // ad
+selectCodeEditor("alu.sv", 348, 615, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 721, 617); // ad
+selectCodeEditor("alu.sv", 721, 617, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 710, 738); // ad
+selectCodeEditor("alu.sv", 449, 618); // ad
+selectCodeEditor("alu.sv", 449, 618, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 476, 615); // ad
+selectCodeEditor("alu.sv", 592, 838); // ad
+selectCodeEditor("alu.sv", 529, 637); // ad
+selectCodeEditor("alu.sv", 684, 613); // ad
+selectCodeEditor("alu.sv", 682, 646); // ad
+selectCodeEditor("alu.sv", 663, 793); // ad
+// Elapsed time: 10 seconds
+selectCodeEditor("alu.sv", 906, 874); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 34m:45s
+// Elapsed Time for: 'L.f': 34m:47s
+selectCodeEditor("alu.sv", 425, 1018); // ad
+selectCodeEditor("alu.sv", 534, 1026); // ad
+selectCodeEditor("alu.sv", 523, 1023); // ad
+selectCodeEditor("alu.sv", 504, 1011); // ad
+selectCodeEditor("alu.sv", 568, 1047); // ad
+selectCodeEditor("alu.sv", 425, 1072); // ad
+selectCodeEditor("alu.sv", 484, 1068); // ad
+selectCodeEditor("alu.sv", 618, 1086); // ad
+selectCodeEditor("alu.sv", 633, 1060); // ad
+selectCodeEditor("alu.sv", 635, 1104); // ad
+selectCodeEditor("alu.sv", 692, 958); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 35m:03s
+selectCodeEditor("alu.sv", 281, 964); // ad
+// Elapsed Time for: 'L.f': 35m:05s
+// Elapsed time: 18 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "substractor.sv", 3); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+selectCodeEditor("alu.sv", 297, 738); // ad
+selectCodeEditor("alu.sv", 317, 680); // ad
+// Elapsed time: 13 seconds
+selectCodeEditor("alu.sv", 83, 572); // ad
+selectCodeEditor("alu.sv", 83, 572, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 377, 853); // ad
+// Elapsed time: 11 seconds
+selectCodeEditor("alu.sv", 216, 690); // ad
+selectCodeEditor("alu.sv", 216, 690, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 79, 714); // ad
+selectCodeEditor("alu.sv", 491, 778); // ad
+// Elapsed time: 12 seconds
+selectCodeEditor("alu.sv", 220, 810); // ad
+selectCodeEditor("alu.sv", 220, 810, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 408, 904); // ad
+selectCodeEditor("alu.sv", 223, 698); // ad
+selectCodeEditor("alu.sv", 223, 698, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 193, 1210); // ad
+selectCodeEditor("alu.sv", 193, 1191); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 306, 1165); // ad
+selectCodeEditor("alu.sv", 306, 1165, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 275, 1222); // ad
+selectCodeEditor("alu.sv", 261, 1237); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 684, 1201); // ad
+selectCodeEditor("alu.sv", 454, 1145); // ad
+selectCodeEditor("alu.sv", 394, 1227); // ad
+selectCodeEditor("alu.sv", 414, 1202); // ad
+selectCodeEditor("alu.sv", 427, 1226); // ad
+selectCodeEditor("alu.sv", 235, 733); // ad
+selectCodeEditor("alu.sv", 235, 733, false, false, false, false, true); // ad - Double Click
+// Elapsed time: 16 seconds
+selectCodeEditor("alu.sv", 573, 1162); // ad
+// Elapsed time: 23 seconds
+selectCodeEditor("alu.sv", 242, 721); // ad
+selectCodeEditor("alu.sv", 242, 721, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 236, 725); // ad
+selectCodeEditor("alu.sv", 236, 725, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 149, 1179); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 142, 740); // ad
+selectCodeEditor("alu.sv", 142, 740, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 228, 1177); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 920, 1078); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 37m:47s
+// Elapsed Time for: 'L.f': 37m:49s
+// HMemoryUtils.trashcanNow. Engine heap size: 2,231 MB. GUI used memory: 109 MB. Current time: 11/20/26, 5:59:44 PM EET
+// Elapsed time: 71 seconds
+selectCodeEditor("alu.sv", 821, 1079); // ad
+// Elapsed time: 76 seconds
+selectCodeEditor("alu.sv", 505, 566); // ad
+// Elapsed time: 114 seconds
+selectCodeEditor("alu.sv", 372, 566); // ad
+selectCodeEditor("alu.sv", 430, 565); // ad
+selectCodeEditor("alu.sv", 457, 563); // ad
+// Elapsed time: 11 seconds
+selectCodeEditor("alu.sv", 507, 556); // ad
+selectCodeEditor("alu.sv", 507, 556, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 573, 563); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 762, 663); // ad
+selectCodeEditor("alu.sv", 170, 718); // ad
+selectCodeEditor("alu.sv", 179, 868); // ad
+selectCodeEditor("alu.sv", 631, 869); // ad
+// Elapsed time: 16 seconds
+selectCodeEditor("alu.sv", 662, 867); // ad
+selectCodeEditor("alu.sv", 829, 860); // ad
+selectCodeEditor("alu.sv", 791, 992); // ad
+selectCodeEditor("alu.sv", 1054, 909); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 42m:43s
+// Elapsed Time for: 'L.f': 42m:45s
+// Elapsed time: 12 seconds
+selectCodeEditor("alu.sv", 282, 1097); // ad
+selectCodeEditor("alu.sv", 497, 405); // ad
+selectCodeEditor("alu.sv", 497, 405, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 197, 1033); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 599, 1051); // ad
+selectCodeEditor("alu.sv", 177, 892); // ad
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 243, 1066); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 277, 1069); // ad
+selectCodeEditor("alu.sv", 535, 1076); // ad
+selectCodeEditor("alu.sv", 535, 1063); // ad
+selectCodeEditor("alu.sv", 209, 1093); // ad
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 252, 1097); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 240, 1120); // ad
+selectCodeEditor("alu.sv", 329, 1145); // ad
+selectCodeEditor("alu.sv", 305, 1154); // ad
+selectCodeEditor("alu.sv", 305, 1146); // ad
+selectCodeEditor("alu.sv", 474, 1135); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 43m:41s
+// Elapsed Time for: 'L.f': 43m:43s
+// Elapsed time: 127 seconds
+selectCodeEditor("alu.sv", 685, 720); // ad
+// Elapsed time: 15 seconds
+selectCodeEditor("alu.sv", 727, 784); // ad
+selectCodeEditor("alu.sv", 740, 714); // ad
+selectCodeEditor("alu.sv", 740, 714, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+// Elapsed time: 32 seconds
+selectCodeEditor("alu.sv", 301, 1087); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+// Elapsed time: 14 seconds
+selectCodeEditor("alu.sv", 448, 1078); // ad
+selectCodeEditor("alu.sv", 473, 1133); // ad
+// Elapsed time: 29 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SUB8 : xil_defaultlib.substractor]", 3, false); // E
+selectCodeEditor("alu.sv", 342, 215); // ad
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SUB8 : xil_defaultlib.substractor]", 3, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SUB8 : xil_defaultlib.substractor]", 3, false, false, false, false, false, true); // E - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, ripple_carry_adder (adder.sv)]", 10, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, ripple_carry_adder (adder.sv)]", 10, false, false, false, false, false, true); // E - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, ripple_carry_adder (adder.sv)]", 10, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), ADD8 : ripple_carry_adder (substractor.sv)]", 2, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), ADD8 : ripple_carry_adder (substractor.sv)]", 2, true, false, false, false, false, true); // E - Double Click - Node
+selectCodeEditor("substractor.sv", 218, 548); // ad
+selectCodeEditor("substractor.sv", 218, 548, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("substractor.sv", 219, 561); // ad
+selectCodeEditor("substractor.sv", 219, 561, false, false, false, false, true); // ad - Double Click
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+selectCodeEditor("alu.sv", 117, 431); // ad
+selectCodeEditor("alu.sv", 117, 431, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "substractor.sv", 3); // o
+typeControlKey((HResource) null, "substractor.sv", 'v'); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 47m:52s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+selectCodeEditor("alu.sv", 466, 435); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 47m:54s
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), ADD8 : ripple_carry_adder (substractor.sv)]", 2); // E
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 47m:56s
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed Time for: 'L.f': 47m:58s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "substractor.sv", 3); // o
+// Elapsed Time for: 'L.f': 48m:00s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+// Elapsed time: 23 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), INV8 : inv8 (inv8.sv)]", 7, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), INV8 : inv8 (inv8.sv)]", 7, false, false, false, false, false, true); // E - Double Click
+selectCodeEditor("inv8.sv", 120, 572); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "substractor.sv", 3); // o
+selectCodeEditor("substractor.sv", 310, 594); // ad
+typeControlKey((HResource) null, "substractor.sv", 'c'); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "inv8.sv", 4); // o
+selectCodeEditor("inv8.sv", 178, 559); // ad
+typeControlKey((HResource) null, "inv8.sv", 'v'); // ad
+selectCodeEditor("inv8.sv", 4, 596); // ad
+selectCodeEditor("inv8.sv", 51, 622); // ad
+selectCodeEditor("inv8.sv", 140, 611); // ad
+selectCodeEditor("inv8.sv", 732, 686); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 48m:48s
+closeView(PAResourceOtoP.PAViews_CODE, "Code"); // F
+// Elapsed Time for: 'L.f': 48m:50s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+selectCodeEditor("alu.sv", 98, 718); // ad
+selectCodeEditor("alu.sv", 788, 771); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 49m:02s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHL8 : shl8 (shl8.sv)]", 8, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHL8 : shl8 (shl8.sv)]", 8, false, false, false, false, false, true); // E - Double Click
+// Elapsed Time for: 'L.f': 49m:04s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+selectCodeEditor("alu.sv", 128, 967); // ad
+selectCodeEditor("alu.sv", 240, 896); // ad
+selectCodeEditor("alu.sv", 237, 830); // ad
+selectCodeEditor("alu.sv", 332, 836); // ad
+selectCodeEditor("alu.sv", 453, 930); // ad
+selectCodeEditor("alu.sv", 644, 790); // ad
+selectCodeEditor("alu.sv", 644, 790, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 438, 787); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 696, 784); // ad
+selectCodeEditor("alu.sv", 566, 789); // ad
+selectCodeEditor("alu.sv", 969, 780); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 49m:38s
+// Elapsed Time for: 'L.f': 49m:40s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "shl8.sv", 4); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "substractor.sv", 3); // o
+// Run Command: RDIResourceCommand.RDICommands_COPY
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "shl8.sv", 4); // o
+selectCodeEditor("shl8.sv", 124, 562); // ad
+selectCodeEditor("shl8.sv", 125, 570); // ad
+typeControlKey((HResource) null, "shl8.sv", 'v'); // ad
+selectCodeEditor("shl8.sv", 124, 559); // ad
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 2); // o
+selectCodeEditor("adder.sv", 309, 584); // ad
+typeControlKey((HResource) null, "adder.sv", 'c'); // ad
+typeControlKey((HResource) null, "adder.sv", 'c'); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "shl8.sv", 4); // o
+typeControlKey((HResource) null, "shl8.sv", 'v'); // ad
+selectCodeEditor("shl8.sv", 127, 567); // ad
+selectCodeEditor("shl8.sv", 119, 566); // ad
+selectCodeEditor("shl8.sv", 242, 593); // ad
+selectCodeEditor("shl8.sv", 3, 590); // ad
+selectCodeEditor("shl8.sv", 2, 613); // ad
+selectCodeEditor("shl8.sv", 19, 619); // ad
+typeControlKey(null, null, 'z');
+selectCodeEditor("shl8.sv", 3, 622); // ad
+selectCodeEditor("shl8.sv", 73, 622); // ad
+selectCodeEditor("shl8.sv", 305, 629); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+selectCodeEditor("shl8.sv", 133, 621); // ad
+// Elapsed Time for: 'L.f': 50m:18s
+// Elapsed Time for: 'L.f': 50m:20s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 50m:24s
+// Elapsed Time for: 'L.f': 50m:26s
+// Elapsed time: 10 seconds
+selectCodeEditor("shl8.sv", 83, 648); // ad
+selectCodeEditor("shl8.sv", 98, 657); // ad
+selectCodeEditor("shl8.sv", 83, 661); // ad
+typeControlKey((HResource) null, "shl8.sv", 'c'); // ad
+closeView(PAResourceOtoP.PAViews_CODE, "Code"); // F
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 2); // o
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHR8 : shr8 (shr8.sv)]", 9, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHR8 : shr8 (shr8.sv)]", 9, false, false, false, false, false, true); // E - Double Click
+selectCodeEditor("shr8.sv", 100, 634); // ad
+typeControlKey((HResource) null, "shr8.sv", 'v'); // ad
+selectCodeEditor("shr8.sv", 388, 622); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 2); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+// Elapsed Time for: 'L.f': 50m:38s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 50m:40s
+// Tcl Message: update_compile_order -fileset sources_1 
+selectCodeEditor("alu.sv", 99, 409); // ad
+// Elapsed Time for: 'L.f': 50m:42s
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 89, 541); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+// Elapsed Time for: 'L.f': 50m:44s
+selectCodeEditor("alu.sv", 91, 665); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 461, 710); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 50m:46s
+closeView(PAResourceOtoP.PAViews_CODE, "Code"); // F
+// Elapsed Time for: 'L.f': 50m:48s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHR8 : xil_defaultlib.shr8]", 11, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHR8 : xil_defaultlib.shr8]", 11, false, false, false, false, false, true); // E - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHL8 : shl8 (shl8.sv)]", 10, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHL8 : shl8 (shl8.sv)]", 10, false, false, false, false, false, true); // E - Double Click
+// Elapsed time: 34 seconds
+selectCodeEditor("shl8.sv", 107, 300); // ad
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHR8 : xil_defaultlib.shr8]", 11, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHR8 : xil_defaultlib.shr8]", 11, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHR8 : xil_defaultlib.shr8]", 11, false, false, false, false, false, true); // E - Double Click
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Syntax Error Files]", 1); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Syntax Error Files, shr8.sv]", 2, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Syntax Error Files, shr8.sv]", 2, false, false, false, false, false, true); // E - Double Click
+selectCodeEditor("shr8.sv", 297, 651); // ad
+selectCodeEditor("shr8.sv", 171, 564); // ad
+selectCodeEditor("shr8.sv", 508, 602); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 51m:48s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 51m:50s
+// Tcl Message: update_compile_order -fileset sources_1 
+closeView(PAResourceOtoP.PAViews_CODE, "Code"); // F
+// Elapsed Time for: 'L.f': 51m:52s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 1); // o
+selectCodeEditor("alu.sv", 510, 822); // ad
+// Elapsed Time for: 'L.f': 51m:54s
+selectCodeEditor("alu.sv", 510, 885); // ad
+selectCodeEditor("alu.sv", 413, 812); // ad
+selectCodeEditor("alu.sv", 77, 396); // ad
+selectCodeEditor("alu.sv", 221, 865); // ad
+selectCodeEditor("alu.sv", 299, 848); // ad
+selectCodeEditor("alu.sv", 343, 881); // ad
+selectCodeEditor("alu.sv", 944, 794); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 52m:14s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 52m:16s
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed Time for: 'L.f': 52m:18s
+// Elapsed Time for: 'L.f': 52m:20s
+// Elapsed time: 678 seconds
+selectCodeEditor("alu.sv", 870, 1056); // ad
+selectCodeEditor("alu.sv", 798, 973); // ad
+// Elapsed time: 174 seconds
+selectButton(PAResourceCommand.PACommandNames_ADD_SOURCES, "Sources_add_sources"); // B
+// Run Command: PAResourceCommand.PACommandNames_ADD_SOURCES
+selectButton("NEXT", "Next >"); // JButton
+selectButton(PAResourceQtoS.SrcChooserPanel_ADD_HDL_AND_NETLIST_FILES_TO_YOUR_PROJECT, "Add Files"); // a
+dismissFileChooser();
+selectButton(PAResourceQtoS.SrcChooserPanel_CREATE_FILE, "Create File"); // a
+selectComboBox(PAResourceAtoD.CreateSrcFileDialog_FILE_TYPE, "SystemVerilog", 2); // bd
+setText(PAResourceAtoD.CreateSrcFileDialog_FILE_NAME, "RRC"); // Q
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+dismissDialog("Create Source File"); // m
+selectButton(PAResourceQtoS.SrcChooserPanel_CREATE_FILE, "Create File"); // a
+selectComboBox(PAResourceAtoD.CreateSrcFileDialog_FILE_TYPE, "SystemVerilog", 2); // bd
+setText(PAResourceAtoD.CreateSrcFileDialog_FILE_NAME, "RLC"); // Q
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+dismissDialog("Create Source File"); // m
+selectButton("FINISH", "Finish"); // JButton
+// 'f' command handler elapsed time: 28 seconds
+dismissDialog("Add Sources"); // c
+// Tcl Message: close [ open C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/RRC.sv w ] 
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: add_files C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/RRC.sv 
+// Tcl Message: close [ open C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/RLC.sv w ] 
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: add_files C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/RLC.sv 
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel"); // a
+selectButton("OptionPane.button", "Yes"); // JButton
+dismissDialog("Define Modules"); // p
+// Elapsed Time for: 'L.f': 01h:07m:06s
+selectButton(PAResourceCommand.PACommandNames_ADD_SOURCES, "Sources_add_sources"); // B
+// Run Command: PAResourceCommand.PACommandNames_ADD_SOURCES
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:07m:08s
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed Time for: 'L.f': 01h:07m:10s
+// 'f' command handler elapsed time: 4 seconds
+dismissDialog("Add Sources"); // c
+// Elapsed Time for: 'L.f': 01h:07m:12s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Non-module Files]", 1, true); // E - Node
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Non-module Files]", 1); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Non-module Files, RLC.sv]", 2, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Non-module Files, RRC.sv]", 3, false, true, false, false, false, false); // E - Shift Key
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Non-module Files, RLC.sv]", 2, false, false, false, false, true, false); // E - Popup Trigger
+selectMenu(PAResourceCommand.PACommandNames_OPEN_FILE_WITH, "Open With"); // al
+selectMenuItem(RDIResourceCommand.RDICommands_DELETE, "Remove File from Project..."); // ao
+// Run Command: RDIResourceCommand.RDICommands_DELETE
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+dismissDialog("Remove Sources"); // V
+// Tcl Message: export_ip_user_files -of_objects  [get_files C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/RLC.sv] -no_script -reset -force -quiet 
+// Tcl Message: export_ip_user_files -of_objects  [get_files C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/RRC.sv] -no_script -reset -force -quiet 
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: remove_files  {C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/RLC.sv C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/RRC.sv} 
+// Elapsed Time for: 'L.f': 01h:07m:18s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Non-module Files]", 1, true); // E - Node
+// Elapsed Time for: 'L.f': 01h:07m:20s
+selectButton(PAResourceCommand.PACommandNames_ADD_SOURCES, "Sources_add_sources"); // B
+// Run Command: PAResourceCommand.PACommandNames_ADD_SOURCES
+selectButton("NEXT", "Next >"); // JButton
+selectButton(PAResourceQtoS.SrcChooserPanel_CREATE_FILE, "Create File"); // a
+selectComboBox(PAResourceAtoD.CreateSrcFileDialog_FILE_TYPE, "SystemVerilog", 2); // bd
+setText(PAResourceAtoD.CreateSrcFileDialog_FILE_NAME, "rrc"); // Q
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+dismissDialog("Create Source File"); // m
+selectButton(PAResourceQtoS.SrcChooserPanel_CREATE_FILE, "Create File"); // a
+selectComboBox(PAResourceAtoD.CreateSrcFileDialog_FILE_TYPE, "SystemVerilog", 2); // bd
+setText(PAResourceAtoD.CreateSrcFileDialog_FILE_NAME, "rlc"); // Q
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+dismissDialog("Create Source File"); // m
+selectButton("FINISH", "Finish"); // JButton
+// 'f' command handler elapsed time: 15 seconds
+dismissDialog("Add Sources"); // c
+// Tcl Message: close [ open C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/rrc.sv w ] 
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: add_files C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/rrc.sv 
+// Tcl Message: close [ open C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/rlc.sv w ] 
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: add_files C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/rlc.sv 
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+selectButton("OptionPane.button", "Yes"); // JButton
+// TclEventType: FILE_SET_CHANGE
+dismissDialog("Define Modules"); // p
+// Elapsed Time for: 'L.f': 01h:07m:46s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:07m:48s
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed Time for: 'L.f': 01h:07m:50s
+// Elapsed Time for: 'L.f': 01h:07m:52s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, and8 (and8.sv)]", 8, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, and8 (and8.sv)]", 8, false, false, false, false, false, true); // E - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, xor8 (xor8.sv)]", 11, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), INV8 : inv8 (inv8.sv)]", 5, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), INV8 : inv8 (inv8.sv)]", 5, false, false, false, false, false, true); // E - Double Click
+// HMemoryUtils.trashcanNow. Engine heap size: 2,242 MB. GUI used memory: 95 MB. Current time: 11/20/26, 6:29:45 PM EET
+selectCodeEditor("inv8.sv", 312, 598); // ad
+typeControlKey((HResource) null, "inv8.sv", 'c'); // ad
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, or8 (or8.sv)]", 9, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, or8 (or8.sv)]", 9, false, false, false, false, false, true); // E - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, rrc (rrc.sv)]", 10, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, rrc (rrc.sv)]", 10, false, false, false, false, false, true); // E - Double Click
+selectCodeEditor("rrc.sv", 144, 598); // ad
+typeControlKey((HResource) null, "rrc.sv", 'v'); // ad
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, or8 (or8.sv)]", 9, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, or8 (or8.sv)]", 9, false, false, false, false, false, true); // E - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHL8 : shl8 (shl8.sv)]", 6, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHL8 : shl8 (shl8.sv)]", 6, false, false, false, false, false, true); // E - Double Click
+selectCodeEditor("shl8.sv", 287, 664); // ad
+typeControlKey((HResource) null, "shl8.sv", 'c'); // ad
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, and8 (and8.sv)]", 8, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, or8 (or8.sv)]", 9, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, rrc (rrc.sv)]", 10, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, rrc (rrc.sv)]", 10, false, false, false, false, false, true); // E - Double Click
+selectCodeEditor("rrc.sv", 316, 583); // ad
+typeControlKey((HResource) null, "rrc.sv", 'v'); // ad
+selectCodeEditor("rrc.sv", 114, 671); // ad
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Non-module Files]", 1, true); // E - Node
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Non-module Files]", 1); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Non-module Files, rlc.sv]", 2, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Non-module Files, rlc.sv]", 2, false, false, false, false, false, true); // E - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, rrc (rrc.sv)]", 11, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, rrc (rrc.sv)]", 11, false, false, false, false, false, true); // E - Double Click
+typeControlKey((HResource) null, "rrc.sv", 'c'); // ad
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Non-module Files, rlc.sv]", 2, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Non-module Files, rlc.sv]", 2, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Non-module Files, rlc.sv]", 2, false, false, false, false, false, true); // E - Double Click
+selectCodeEditor("rlc.sv", 491, 192); // ad
+typeControlKey((HResource) null, "rlc.sv", 'v'); // ad
+selectCodeEditor("rlc.sv", 94, 569); // ad
+selectCodeEditor("rlc.sv", 187, 197); // ad
+selectCodeEditor("rlc.sv", 428, 272); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:08m:40s
+selectCodeEditor("rlc.sv", 546, 651); // ad
+// Elapsed Time for: 'L.f': 01h:08m:42s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rrc.sv", 7); // o
+selectCodeEditor("rrc.sv", 958, 198); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:08m:52s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 2); // o
+// Elapsed Time for: 'L.f': 01h:08m:54s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc.sv", 9); // o
+selectCodeEditor("rlc.sv", 327, 625); // ad
+selectCodeEditor("rlc.sv", 98, 641); // ad
+selectCodeEditor("rlc.sv", 98, 641, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "rlc.sv", 'c'); // ad
+selectCodeEditor("rlc.sv", 340, 646); // ad
+typeControlKey((HResource) null, "rlc.sv", 'v'); // ad
+selectCodeEditor("rlc.sv", 323, 624); // ad
+selectCodeEditor("rlc.sv", 322, 627); // ad
+selectCodeEditor("rlc.sv", 254, 646); // ad
+selectCodeEditor("rlc.sv", 188, 656); // ad
+selectCodeEditor("rlc.sv", 216, 663); // ad
+typeControlKey((HResource) null, "rlc.sv", 'c'); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "shl8.sv", 8); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rrc.sv", 7); // o
+selectCodeEditor("rrc.sv", 238, 655); // ad
+selectCodeEditor("rrc.sv", 267, 643); // ad
+typeControlKey((HResource) null, "rrc.sv", 'v'); // ad
+selectCodeEditor("rrc.sv", 270, 643); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:09m:14s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc.sv", 9); // o
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+closeView(PAResourceOtoP.PAViews_CODE, "Code"); // F
+// Elapsed Time for: 'L.f': 01h:09m:16s
+// Elapsed Time for: 'L.f': 01h:09m:18s
+selectCodeEditor("rlc.sv", 675, 845); // ad
+selectCodeEditor("rlc.sv", 139, 682); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:09m:24s
+// Elapsed Time for: 'L.f': 01h:09m:26s
+// Elapsed time: 26 seconds
+selectCodeEditor("rlc.sv", 251, 696); // ad
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHL8 : shl8 (shl8.sv)]", 5, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHL8 : shl8 (shl8.sv)]", 5, false, false, false, false, false, true); // E - Double Click
+selectCodeEditor("shl8.sv", 289, 684); // ad
+typeControlKey((HResource) null, "shl8.sv", 'c'); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc.sv", 5); // o
+typeControlKey((HResource) null, "rlc.sv", 'v'); // ad
+selectCodeEditor("rlc.sv", 235, 749); // ad
+selectCodeEditor("rlc.sv", 248, 781); // ad
+selectCodeEditor("rlc.sv", 257, 771); // ad
+selectCodeEditor("rlc.sv", 397, 699); // ad
+// Elapsed time: 17 seconds
+selectCodeEditor("rlc.sv", 499, 733); // ad
+selectCodeEditor("rlc.sv", 149, 748); // ad
+typeControlKey((HResource) null, "rlc.sv", 'c'); // ad
+selectCodeEditor("rlc.sv", 386, 760); // ad
+typeControlKey((HResource) null, "rlc.sv", 'v'); // ad
+// Elapsed time: 55 seconds
+selectCodeEditor("rlc.sv", 166, 651); // ad
+selectCodeEditor("rlc.sv", 166, 651, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "rlc.sv", 'c'); // ad
+selectCodeEditor("rlc.sv", 141, 783); // ad
+typeControlKey((HResource) null, "rlc.sv", 'v'); // ad
+selectCodeEditor("rlc.sv", 102, 804); // ad
+selectCodeEditor("rlc.sv", 102, 782); // ad
+selectCodeEditor("rlc.sv", 94, 791); // ad
+selectCodeEditor("rlc.sv", 89, 795); // ad
+selectCodeEditor("rlc.sv", 249, 795); // ad
+selectCodeEditor("rlc.sv", 224, 760); // ad
+typeControlKey((HResource) null, "rlc.sv", 'c'); // ad
+selectCodeEditor("rlc.sv", 253, 794); // ad
+typeControlKey((HResource) null, "rlc.sv", 'v'); // ad
+selectCodeEditor("rlc.sv", 334, 814); // ad
+selectCodeEditor("rlc.sv", 367, 735); // ad
+selectCodeEditor("rlc.sv", 375, 704); // ad
+selectCodeEditor("rlc.sv", 383, 711); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:11m:38s
+// Elapsed Time for: 'L.f': 01h:11m:40s
+// Elapsed time: 54 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), SHL8 : shl8 (shl8.sv)]", 5, false, false, false, false, true, false); // E - Popup Trigger
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 12, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 12, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 13, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 13, true, false, false, false, true, false); // E - Popup Trigger - Node
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 13); // E
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 13); // E
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 13); // E
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1]", 14); // E
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1]", 14); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 13, true, false, false, false, true, false); // E - Popup Trigger - Node
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // al
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // al
+selectMenuItem(PAResourceCommand.PACommandNames_ADD_SOURCES, "Add Sources..."); // ao
+// Run Command: PAResourceCommand.PACommandNames_ADD_SOURCES
+selectButton("NEXT", "Next >"); // JButton
+selectButton(PAResourceQtoS.SrcChooserPanel_CREATE_FILE, "Create File"); // a
+selectComboBox(PAResourceAtoD.CreateSrcFileDialog_FILE_TYPE, "SystemVerilog", 2); // bd
+setText(PAResourceAtoD.CreateSrcFileDialog_FILE_NAME, "rlc_tb"); // Q
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+// Tcl Command: 'file mkdir C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sim_1/new'
+dismissDialog("Create Source File"); // m
+// Tcl Message: file mkdir C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sim_1/new 
+selectButton(PAResourceQtoS.SrcChooserPanel_CREATE_FILE, "Create File"); // a
+dismissDialog("Create Source File"); // m
+selectButton("FINISH", "Finish"); // JButton
+// 'f' command handler elapsed time: 19 seconds
+dismissDialog("Add Sources"); // c
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: set_property SOURCE_SET sources_1 [get_filesets sim_1] 
+// Tcl Message: close [ open C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sim_1/new/rlc_tb.sv w ] 
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: add_files -fileset sim_1 C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sim_1/new/rlc_tb.sv 
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+selectButton("OptionPane.button", "Yes"); // JButton
+// TclEventType: FILE_SET_CHANGE
+dismissDialog("Define Module"); // p
+// Elapsed Time for: 'L.f': 01h:13m:08s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:13m:10s
+// Tcl Message: update_compile_order -fileset sim_1 
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1]", 14); // E
+// Elapsed Time for: 'L.f': 01h:13m:12s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, rlc_tb (rlc_tb.sv)]", 19, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, rlc_tb (rlc_tb.sv)]", 19, false, false, false, false, false, true); // E - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 13, true); // E - Node
+// Elapsed Time for: 'L.f': 01h:13m:14s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 13, true, false, false, false, false, true); // E - Double Click - Node
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 13); // E
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "shl8.sv", 6); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc.sv", 5); // o
+selectCodeEditor("rlc.sv", 151, 686); // ad
+typeControlKey((HResource) null, "rlc.sv", 'c'); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "shl8.sv", 6); // o
+selectCodeEditor("shl8.sv", 95, 659); // ad
+selectCodeEditor("shl8.sv", 471, 722); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc_tb.sv", 7); // o
+selectCodeEditor("rlc_tb.sv", 206, 581); // ad
+typeControlKey((HResource) null, "rlc_tb.sv", 'v'); // ad
+selectCodeEditor("rlc_tb.sv", 179, 556); // ad
+selectCodeEditor("rlc_tb.sv", 191, 570); // ad
+selectCodeEditor("rlc_tb.sv", 159, 571); // ad
+selectCodeEditor("rlc_tb.sv", 315, 690); // ad
+selectCodeEditor("rlc_tb.sv", 185, 690); // ad
+selectCodeEditor("rlc_tb.sv", 193, 673); // ad
+selectCodeEditor("rlc_tb.sv", 102, 595); // ad
+// Elapsed time: 10 seconds
+selectCodeEditor("rlc_tb.sv", 190, 630); // ad
+selectCodeEditor("rlc_tb.sv", 160, 592); // ad
+selectCodeEditor("rlc_tb.sv", 161, 606); // ad
+typeControlKey((HResource) null, "rlc_tb.sv", 'v'); // ad
+selectCodeEditor("rlc_tb.sv", 147, 602); // ad
+selectCodeEditor("rlc_tb.sv", 87, 590); // ad
+selectCodeEditor("rlc_tb.sv", 79, 607); // ad
+selectCodeEditor("rlc_tb.sv", 93, 618); // ad
+selectCodeEditor("rlc_tb.sv", 323, 631); // ad
+selectCodeEditor("rlc_tb.sv", 310, 612); // ad
+selectCodeEditor("rlc_tb.sv", 314, 699); // ad
+selectCodeEditor("rlc_tb.sv", 124, 613); // ad
+selectCodeEditor("rlc_tb.sv", 121, 645); // ad
+selectCodeEditor("rlc_tb.sv", 148, 647); // ad
+selectCodeEditor("rlc_tb.sv", 156, 657); // ad
+selectCodeEditor("rlc_tb.sv", 166, 645); // ad
+selectCodeEditor("rlc_tb.sv", 155, 645); // ad
+selectCodeEditor("rlc_tb.sv", 255, 676); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:14m:26s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "shl8.sv", 6); // o
+// Elapsed Time for: 'L.f': 01h:14m:28s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc_tb.sv", 7); // o
+selectCodeEditor("rlc_tb.sv", 228, 702); // ad
+selectCodeEditor("rlc_tb.sv", 219, 704); // ad
+// Elapsed time: 20 seconds
+selectCodeEditor("rlc_tb.sv", 272, 702); // ad
+// Elapsed time: 10 seconds
+selectCodeEditor("rlc_tb.sv", 723, 683); // ad
+// Elapsed time: 12 seconds
+selectCodeEditor("rlc_tb.sv", 130, 765); // ad
+selectCodeEditor("rlc_tb.sv", 190, 743); // ad
+// Elapsed time: 17 seconds
+selectCodeEditor("rlc_tb.sv", 208, 718); // ad
+selectCodeEditor("rlc_tb.sv", 232, 626); // ad
+selectCodeEditor("rlc_tb.sv", 258, 604); // ad
+selectCodeEditor("rlc_tb.sv", 197, 601); // ad
+selectCodeEditor("rlc_tb.sv", 637, 663); // ad
+selectCodeEditor("rlc_tb.sv", 535, 697); // ad
+selectCodeEditor("rlc_tb.sv", 348, 712); // ad
+// Elapsed time: 17 seconds
+selectCodeEditor("rlc_tb.sv", 194, 714); // ad
+// Elapsed time: 10 seconds
+selectCodeEditor("rlc_tb.sv", 522, 674); // ad
+selectCodeEditor("rlc_tb.sv", 252, 720); // ad
+selectCodeEditor("rlc_tb.sv", 662, 768); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:16m:16s
+// Elapsed Time for: 'L.f': 01h:16m:18s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, rlc_tb (rlc_tb.sv)]", 16, true); // E - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, rlc_tb (rlc_tb.sv)]", 16, true, false, false, false, true, false); // E - Popup Trigger - Node
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // al
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // al
+selectMenuItem(PAResourceCommand.PACommandNames_SET_AS_TOP, "Set as Top"); // ao
+// Run Command: PAResourceCommand.PACommandNames_SET_AS_TOP
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: set_property top rlc_tb [get_filesets sim_1] 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// Tcl Message: set_property top_lib xil_defaultlib [get_filesets sim_1] 
+// TclEventType: DG_GRAPH_STALE
+// Elapsed Time for: 'L.f': 01h:16m:22s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:16m:24s
+// Tcl Message: update_compile_order -fileset sim_1 
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis, Run Synthesis]", 15, false); // f
+// Elapsed Time for: 'L.f': 01h:16m:26s
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Simulation, Run Simulation]", 10, false); // f
+// Elapsed Time for: 'L.f': 01h:16m:28s
+selectMenuItem(PAResourceCommand.PACommandNames_SIMULATION_RUN_BEHAVIORAL, "Run Behavioral Simulation"); // ao
+// Run Command: PAResourceCommand.PACommandNames_SIMULATION_RUN_BEHAVIORAL
+// TclEventType: LAUNCH_SIM
+// Tcl Message: launch_simulation 
+// Tcl Message: Command: launch_simulation  
+// Tcl Message: INFO: [Vivado 12-12493] Simulation top is 'rlc_tb' 
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' INFO: [SIM-utils-51] Simulation object is 'sim_1' INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2023.1/tps/boost_1_72_0' INFO: [SIM-utils-54] Inspecting design source files for 'rlc_tb' in fileset 'sim_1'... INFO: [USF-XSim-97] Finding global include files... INFO: [USF-XSim-98] Fetching design files from 'sim_1'... INFO: [USF-XSim-2] XSim::Compile design INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' 
+// Tcl Message: "xvlog --incr --relax -L uvm -prj rlc_tb_vlog.prj" 
+// TclEventType: LAUNCH_SIM_LOG
+// Tcl Message: INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/rlc.sv" into library xil_defaultlib INFO: [VRFC 10-311] analyzing module rlc INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sim_1/new/rlc_tb.sv" into library xil_defaultlib INFO: [VRFC 10-311] analyzing module rlc_tb INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib INFO: [VRFC 10-311] analyzing module glbl 
+// Tcl Message: INFO: [USF-XSim-69] 'compile' step finished in '3' seconds INFO: [USF-XSim-3] XSim::Elaborate design INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' 
+// Tcl Message: "xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot rlc_tb_behav xil_defaultlib.rlc_tb xil_defaultlib.glbl -log elaborate.log" 
+// TclEventType: LAUNCH_SIM
+// TclEventType: LOAD_FEATURE
+// Tcl Message: INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds INFO: [USF-XSim-4] XSim::Simulate design INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' INFO: [USF-XSim-98] *** Running xsim 
+// Tcl Message:    with args "rlc_tb_behav -key {Behavioral:sim_1:Functional:rlc_tb} -tclbatch {rlc_tb.tcl} -log {simulate.log}" 
+// Tcl Message: INFO: [USF-XSim-8] Loading simulator feature 
+// TclEventType: SIMULATION_CREATE_SIMULATION_OBJECT
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // t
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// Tcl Message: Time resolution is 1 ps 
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: WAVEFORM_OPEN_WCFG
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// TclEventType: WAVEFORM_OPEN_WCFG
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 118 MB. Current time: 11/20/26, 6:38:26 PM EET
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// Tcl Message: source rlc_tb.tcl 
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// Tcl Message: # set curr_wave [current_wave_config] # if { [string length $curr_wave] == 0 } { #   if { [llength [get_objects]] > 0} { #     add_wave / #     set_property needs_save false [current_wave_config] #   } else { #      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console." #   } # } 
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_CLEAR_CURRENT_LINE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_MOVE_CURSOR
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: SIMULATION_OBJECT_TREE_RESTORED
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// Tcl Message: # run 1000ns 
+// Tcl Message: INFO: [USF-XSim-96] XSim completed. Design snapshot 'rlc_tb_behav' loaded. INFO: [USF-XSim-97] XSim simulation ran for 1000ns 
+// Tcl Message: launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:10 . Memory (MB): peak = 2648.867 ; gain = 34.758 
+// 'd' command handler elapsed time: 9 seconds
+dismissDialog("Run Simulation"); // e
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+expandTree(RDIResource.WaveformNameTree_WAVEFORM_NAME_TREE, "[true, out[7:0]]", 1); // k
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 117 MB. Current time: 11/20/26, 6:38:29 PM EET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+selectGraphicalView(RDIResource.RDIViews_WAVEFORM_VIEWER, -321, 481); // b
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_MOVE_CURSOR
+expandTree(RDIResource.WaveformNameTree_WAVEFORM_NAME_TREE, "[true, in[7:0]]", 0); // k
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 168 MB. Current time: 11/20/26, 6:38:59 PM EET
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// Elapsed time: 22 seconds
+selectGraphicalView(RDIResource.RDIViews_WAVEFORM_VIEWER, -474, 366); // b
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_MOVE_CURSOR
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 116 MB. Current time: 11/20/26, 6:39:05 PM EET
+selectGraphicalView(RDIResource.RDIViews_WAVEFORM_VIEWER, -452, 315); // b
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_MOVE_CURSOR
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 136 MB. Current time: 11/20/26, 6:39:09 PM EET
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 149 MB. Current time: 11/20/26, 6:39:17 PM EET
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 116 MB. Current time: 11/20/26, 6:39:26 PM EET
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// Elapsed time: 28 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc_tb.sv", 6); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc.sv", 4); // o
+selectCodeEditor("rlc.sv", 417, 759); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Untitled 1", 7); // o
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 116 MB. Current time: 11/20/26, 6:39:43 PM EET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc.sv", 5); // o
+selectCodeEditor("rlc.sv", 234, 742); // ad
+selectCodeEditor("rlc.sv", 286, 727); // ad
+selectCodeEditor("rlc.sv", 299, 710); // ad
+selectCodeEditor("rlc.sv", 316, 775); // ad
+// Elapsed time: 29 seconds
+selectCodeEditor("rlc.sv", 156, 715); // ad
+// Elapsed time: 15 seconds
+selectCodeEditor("rlc.sv", 221, 743); // ad
+typeControlKey((HResource) null, "rlc.sv", 'c'); // ad
+selectCodeEditor("rlc.sv", 330, 717); // ad
+typeControlKey((HResource) null, "rlc.sv", 'v'); // ad
+selectCodeEditor("rlc.sv", 314, 721); // ad
+selectCodeEditor("rlc.sv", 388, 737); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:18m:56s
+// Elapsed Time for: 'L.f': 01h:18m:58s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Untitled 1", 7); // o
+selectButton(PAResourceCommand.PACommandNames_SIMULATION_RELAUNCH, "simulation_relaunch"); // B
+// Run Command: PAResourceCommand.PACommandNames_SIMULATION_RELAUNCH
+// TclEventType: SIMULATION_MODEL_ABOUT_TO_CLOSE
+// Tcl Message: relaunch_sim 
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: SIMULATION_MODEL_RELOADED
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_CLEAR_CURRENT_LINE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: LAUNCH_SIM
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: Command: launch_simulation -step compile -simset sim_1 -mode behavioral 
+// Tcl Message: INFO: [Vivado 12-12493] Simulation top is 'rlc_tb' 
+// Tcl Message: INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' INFO: [SIM-utils-51] Simulation object is 'sim_1' INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2023.1/tps/boost_1_72_0' INFO: [SIM-utils-54] Inspecting design source files for 'rlc_tb' in fileset 'sim_1'... INFO: [USF-XSim-97] Finding global include files... INFO: [USF-XSim-98] Fetching design files from 'sim_1'... INFO: [USF-XSim-2] XSim::Compile design INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' 
+// Tcl Message: "xvlog --incr --relax -L uvm -prj rlc_tb_vlog.prj" 
+// TclEventType: LAUNCH_SIM
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// Tcl Message: INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/rlc.sv" into library xil_defaultlib INFO: [VRFC 10-311] analyzing module rlc INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sim_1/new/rlc_tb.sv" into library xil_defaultlib INFO: [VRFC 10-311] analyzing module rlc_tb 
+// Tcl Message: INFO: [USF-XSim-69] 'compile' step finished in '1' seconds 
+// Tcl Message: Command: launch_simulation -step elaborate -simset sim_1 -mode behavioral 
+// Tcl Message: INFO: [Vivado 12-12493] Simulation top is 'rlc_tb' 
+// Tcl Message: INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' INFO: [SIM-utils-51] Simulation object is 'sim_1' INFO: [USF-XSim-3] XSim::Elaborate design INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' 
+// Tcl Message: "xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot rlc_tb_behav xil_defaultlib.rlc_tb xil_defaultlib.glbl -log elaborate.log" 
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// Tcl Message: INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds 
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_MODEL_ABOUT_TO_CLOSE
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: SIMULATION_MODEL_RELOADED
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_DELETE_ALL_BREAKPOINTS
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_MOVE_CURSOR
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_CLEAR_CURRENT_LINE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_MOVE_CURSOR
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: SIMULATION_OBJECT_TREE_RESTORED
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 142 MB. Current time: 11/20/26, 6:40:58 PM EET
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// Tcl Message: Time resolution is 1 ps relaunch_xsim_kernel: Time (s): cpu = 00:00:00 ; elapsed = 00:00:08 . Memory (MB): peak = 2676.922 ; gain = 0.000 relaunch_sim: Time (s): cpu = 00:00:00 ; elapsed = 00:00:12 . Memory (MB): peak = 2676.922 ; gain = 0.000 
+// 'a' command handler elapsed time: 11 seconds
+// Elapsed time: 12 seconds
+dismissDialog("Relaunch Simulation"); // b
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// Elapsed time: 26 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc.sv", 5); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc_tb.sv", 6); // o
+selectCodeEditor("rlc_tb.sv", 213, 712); // ad
+selectCodeEditor("rlc_tb.sv", 462, 815); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:19m:44s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Untitled 1", 7); // o
+selectButton(PAResourceCommand.PACommandNames_SIMULATION_RELAUNCH, "simulation_relaunch"); // B
+// Run Command: PAResourceCommand.PACommandNames_SIMULATION_RELAUNCH
+// TclEventType: SIMULATION_MODEL_ABOUT_TO_CLOSE
+// Tcl Message: relaunch_sim 
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// [GUI Memory]: 200 MB (+2364kb) [01:20:10]
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: SIMULATION_MODEL_RELOADED
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_CLEAR_CURRENT_LINE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: LAUNCH_SIM
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: Command: launch_simulation -step compile -simset sim_1 -mode behavioral 
+// Tcl Message: INFO: [Vivado 12-12493] Simulation top is 'rlc_tb' 
+// Tcl Message: INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' INFO: [SIM-utils-51] Simulation object is 'sim_1' INFO: [USF-XSim-2] XSim::Compile design INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' 
+// Tcl Message: "xvlog --incr --relax -L uvm -prj rlc_tb_vlog.prj" 
+// TclEventType: LAUNCH_SIM
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// Tcl Message: INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/rlc.sv" into library xil_defaultlib INFO: [VRFC 10-311] analyzing module rlc INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sim_1/new/rlc_tb.sv" into library xil_defaultlib INFO: [VRFC 10-311] analyzing module rlc_tb 
+// Tcl Message: INFO: [USF-XSim-69] 'compile' step finished in '2' seconds 
+// Tcl Message: Command: launch_simulation -step elaborate -simset sim_1 -mode behavioral 
+// Tcl Message: INFO: [Vivado 12-12493] Simulation top is 'rlc_tb' 
+// Tcl Message: INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' INFO: [SIM-utils-51] Simulation object is 'sim_1' INFO: [USF-XSim-3] XSim::Elaborate design INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' 
+// Tcl Message: "xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot rlc_tb_behav xil_defaultlib.rlc_tb xil_defaultlib.glbl -log elaborate.log" 
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// Tcl Message: INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds 
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_MODEL_ABOUT_TO_CLOSE
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: SIMULATION_MODEL_RELOADED
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_DELETE_ALL_BREAKPOINTS
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_MOVE_CURSOR
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_CLEAR_CURRENT_LINE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_MOVE_CURSOR
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: SIMULATION_OBJECT_TREE_RESTORED
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 154 MB. Current time: 11/20/26, 6:41:41 PM EET
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// Tcl Message: Time resolution is 1 ps relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:08 . Memory (MB): peak = 2676.922 ; gain = 0.000 
+// 'a' command handler elapsed time: 8 seconds
+dismissDialog("Relaunch Simulation"); // b
+// Elapsed Time for: 'L.f': 01h:19m:54s
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// Elapsed time: 11 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc_tb.sv", 6); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 0); // o
+selectTab((HResource) null, (HResource) null, "Sources", 1); // aa
+selectCodeEditor("alu.sv", 245, 937); // ad
+// Elapsed time: 24 seconds
+selectCodeEditor("alu.sv", 235, 714); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc_tb.sv", 6); // o
+selectCodeEditor("rlc_tb.sv", 218, 845); // ad
+typeControlKey((HResource) null, "rlc_tb.sv", 'c'); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rrc.sv", 3); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc.sv", 5); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 1); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "substractor.sv", 2); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 0); // o
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 222, 782); // ad
+selectCodeEditor("alu.sv", 156, 742); // ad
+selectCodeEditor("alu.sv", 156, 742, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 178, 768); // ad
+selectCodeEditor("alu.sv", 283, 771); // ad
+typeControlKey(null, null, 'z');
+typeControlKey(null, null, 'z');
+selectCodeEditor("alu.sv", 168, 754); // ad
+selectCodeEditor("alu.sv", 168, 754, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 216, 789); // ad
+selectCodeEditor("alu.sv", 216, 789, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 218, 786); // ad
+selectCodeEditor("alu.sv", 238, 1013); // ad
+selectCodeEditor("alu.sv", 209, 1016); // ad
+selectCodeEditor("alu.sv", 239, 1017); // ad
+selectCodeEditor("alu.sv", 323, 967); // ad
+selectCodeEditor("alu.sv", 185, 1016); // ad
+selectCodeEditor("alu.sv", 185, 1016, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 189, 999); // ad
+selectCodeEditor("alu.sv", 189, 999, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 861, 603); // ad
+selectCodeEditor("alu.sv", 846, 574); // ad
+selectCodeEditor("alu.sv", 764, 597); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 333, 621); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:21m:45s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:21m:47s
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed time: 13 seconds
+selectCodeEditor("alu.sv", 449, 770); // ad
+// Elapsed Time for: 'L.f': 01h:21m:49s
+// Elapsed Time for: 'L.f': 01h:21m:51s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:21m:53s
+selectCodeEditor("alu.sv", 444, 618); // ad
+// Elapsed Time for: 'L.f': 01h:21m:55s
+typeControlKey(null, null, 'z');
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+typeControlKey(null, null, 'z');
+selectCodeEditor("alu.sv", 681, 684); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:22m:03s
+selectCodeEditor("alu.sv", 519, 974); // ad
+// Elapsed Time for: 'L.f': 01h:22m:05s
+selectCodeEditor("alu.sv", 375, 747); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rrc.sv", 3); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc.sv", 5); // o
+selectCodeEditor("rlc.sv", 341, 767); // ad
+typeControlKey((HResource) null, "rlc.sv", 'c'); // ad
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rrc.sv", 4); // o
+selectCodeEditor("rrc.sv", 156, 688); // ad
+typeControlKey((HResource) null, "rrc.sv", 'v'); // ad
+// Elapsed time: 15 seconds
+selectCodeEditor("rrc.sv", 190, 712); // ad
+selectCodeEditor("rrc.sv", 220, 714); // ad
+selectCodeEditor("rrc.sv", 168, 739); // ad
+selectCodeEditor("rrc.sv", 278, 774); // ad
+selectCodeEditor("rrc.sv", 304, 736); // ad
+selectCodeEditor("rrc.sv", 376, 748); // ad
+selectCodeEditor("rrc.sv", 327, 717); // ad
+selectCodeEditor("rrc.sv", 345, 722); // ad
+selectCodeEditor("rrc.sv", 626, 770); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Untitled 1", 7); // o
+// Elapsed Time for: 'L.f': 01h:22m:57s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc_tb.sv", 6); // o
+selectCodeEditor("rlc_tb.sv", 180, 856); // ad
+// Elapsed Time for: 'L.f': 01h:22m:59s
+selectCodeEditor("rlc_tb.sv", 62, 764); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+selectButton(PAResourceCommand.PACommandNames_SIMULATION_RELAUNCH, "simulation_relaunch"); // B
+// Run Command: PAResourceCommand.PACommandNames_SIMULATION_RELAUNCH
+// TclEventType: SIMULATION_MODEL_ABOUT_TO_CLOSE
+// Tcl Message: relaunch_sim 
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: SIMULATION_MODEL_RELOADED
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_CLEAR_CURRENT_LINE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: LAUNCH_SIM
+// Tcl Message: Command: launch_simulation -step compile -simset sim_1 -mode behavioral 
+// Tcl Message: INFO: [Vivado 12-12493] Simulation top is 'rlc_tb' 
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' INFO: [SIM-utils-51] Simulation object is 'sim_1' INFO: [USF-XSim-2] XSim::Compile design INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' 
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// Tcl Message: "xvlog --incr --relax -L uvm -prj rlc_tb_vlog.prj" 
+// TclEventType: LAUNCH_SIM
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/rlc.sv" into library xil_defaultlib INFO: [VRFC 10-311] analyzing module rlc INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sim_1/new/rlc_tb.sv" into library xil_defaultlib INFO: [VRFC 10-311] analyzing module rlc_tb 
+// Tcl Message: INFO: [USF-XSim-69] 'compile' step finished in '1' seconds 
+// Tcl Message: Command: launch_simulation -step elaborate -simset sim_1 -mode behavioral 
+// Tcl Message: INFO: [Vivado 12-12493] Simulation top is 'rlc_tb' 
+// Tcl Message: INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' INFO: [SIM-utils-51] Simulation object is 'sim_1' INFO: [USF-XSim-3] XSim::Elaborate design INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' 
+// Tcl Message: "xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot rlc_tb_behav xil_defaultlib.rlc_tb xil_defaultlib.glbl -log elaborate.log" 
+// Tcl Message: INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds INFO: [USF-XSim-99] Step results log file:'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim/elaborate.log' 
+// Tcl Message: ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim/elaborate.log' file for more information. ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation. 
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors. 
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: ERROR: [Common 17-69] Command failed: ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.  
+// CommandFailedException: ERROR: [Common 17-69] Command failed: ERROR: [Common 17-69] Command failed: ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.   
+// HOptionPane Error: 'ERROR: [Common 17-69] Command failed: ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.   (Relaunch Simulation)'
+// 'a' command handler elapsed time: 7 seconds
+selectButton("OptionPane.button", "OK"); // JButton
+// Elapsed Time for: 'L.f': 01h:23m:11s
+// Elapsed time: 10 seconds
+selectButton(PAResourceAtoD.CmdMsgDialog_OK, "OK"); // f
+dismissDialog("Critical Messages"); // a
+selectButton(PAResourceCommand.PACommandNames_SIMULATION_RELAUNCH, "simulation_relaunch"); // B
+// Run Command: PAResourceCommand.PACommandNames_SIMULATION_RELAUNCH
+// TclEventType: LAUNCH_SIM
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: relaunch_sim 
+// Tcl Message: Command: launch_simulation -step compile -simset sim_1 -mode behavioral 
+// Tcl Message: INFO: [Vivado 12-12493] Simulation top is 'rlc_tb' 
+// Tcl Message: INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' INFO: [SIM-utils-51] Simulation object is 'sim_1' INFO: [USF-XSim-2] XSim::Compile design INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' 
+// TclEventType: LAUNCH_SIM
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: "xvlog --incr --relax -L uvm -prj rlc_tb_vlog.prj" 
+// Tcl Message: INFO: [USF-XSim-69] 'compile' step finished in '1' seconds 
+// Tcl Message: Command: launch_simulation -step elaborate -simset sim_1 -mode behavioral 
+// Tcl Message: INFO: [Vivado 12-12493] Simulation top is 'rlc_tb' 
+// Tcl Message: INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' INFO: [SIM-utils-51] Simulation object is 'sim_1' INFO: [USF-XSim-3] XSim::Elaborate design INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' 
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds INFO: [USF-XSim-99] Step results log file:'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim/elaborate.log' 
+// Tcl Message: ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim/elaborate.log' file for more information. ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation. 
+// Tcl Message: ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors. 
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: ERROR: [Common 17-69] Command failed: ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.  
+// CommandFailedException: ERROR: [Common 17-69] Command failed: ERROR: [Common 17-69] Command failed: ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.   
+// HOptionPane Error: 'ERROR: [Common 17-69] Command failed: ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.   (Relaunch Simulation)'
+// 'a' command handler elapsed time: 4 seconds
+selectButton("OptionPane.button", "OK"); // JButton
+selectButton(PAResourceAtoD.CmdMsgDialog_OK, "OK"); // f
+dismissDialog("Critical Messages"); // a
+selectButton(PAResourceTtoZ.TaskBanner_CLOSE, (String) null); // j
+closeTask("Simulation", "Behavioral Simulation - Functional - sim_1 - rlc_tb", "DesignTask.SIMULATION");
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+dismissDialog("Confirm Close"); // u
+// TclEventType: WAVEFORM_CLOSE_WCFG
+// TclEventType: SIMULATION_CLOSE_SIMULATION
+// Tcl Message: close_sim 
+// Tcl Message: INFO: [Simtcl 6-16] Simulation closed 
+dismissDialog("Close"); // bq
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Simulation, Run Simulation]", 10, false); // f
+selectMenuItem(PAResourceCommand.PACommandNames_SIMULATION_RUN_BEHAVIORAL, "Run Behavioral Simulation"); // ao
+// Run Command: PAResourceCommand.PACommandNames_SIMULATION_RUN_BEHAVIORAL
+// TclEventType: LAUNCH_SIM
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: launch_simulation 
+// Tcl Message: Command: launch_simulation  
+// Tcl Message: INFO: [Vivado 12-12493] Simulation top is 'rlc_tb' 
+// Tcl Message: INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' INFO: [SIM-utils-51] Simulation object is 'sim_1' INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2023.1/tps/boost_1_72_0' INFO: [SIM-utils-54] Inspecting design source files for 'rlc_tb' in fileset 'sim_1'... INFO: [USF-XSim-97] Finding global include files... INFO: [USF-XSim-98] Fetching design files from 'sim_1'... INFO: [USF-XSim-2] XSim::Compile design INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' 
+// Tcl Message: "xvlog --incr --relax -L uvm -prj rlc_tb_vlog.prj" 
+// TclEventType: LAUNCH_SIM_LOG
+// Tcl Message: INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/rrc.sv" into library xil_defaultlib INFO: [VRFC 10-311] analyzing module rrc 
+// Tcl Message: INFO: [USF-XSim-69] 'compile' step finished in '2' seconds INFO: [USF-XSim-3] XSim::Elaborate design INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' 
+// Tcl Message: "xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot rlc_tb_behav xil_defaultlib.rlc_tb xil_defaultlib.glbl -log elaborate.log" 
+// TclEventType: LAUNCH_SIM
+// Tcl Message: INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds INFO: [USF-XSim-4] XSim::Simulate design INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' INFO: [USF-XSim-98] *** Running xsim 
+// Tcl Message:    with args "rlc_tb_behav -key {Behavioral:sim_1:Functional:rlc_tb} -tclbatch {rlc_tb.tcl} -log {simulate.log}" 
+// Tcl Message: INFO: [USF-XSim-8] Loading simulator feature 
+// TclEventType: SIMULATION_CREATE_SIMULATION_OBJECT
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// Elapsed time: 15 seconds
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // t
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: WAVEFORM_OPEN_WCFG
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// TclEventType: WAVEFORM_OPEN_WCFG
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 121 MB. Current time: 11/20/26, 6:45:35 PM EET
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_CLEAR_CURRENT_LINE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_MOVE_CURSOR
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: SIMULATION_OBJECT_TREE_RESTORED
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// Tcl Message: Time resolution is 1 ps 
+// Tcl Message: source rlc_tb.tcl 
+// Tcl Message: # set curr_wave [current_wave_config] # if { [string length $curr_wave] == 0 } { #   if { [llength [get_objects]] > 0} { #     add_wave / #     set_property needs_save false [current_wave_config] #   } else { #      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console." #   } # } # run 1000ns 
+// Tcl Message: xsim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:13 . Memory (MB): peak = 2682.273 ; gain = 5.352 
+// Tcl Message: INFO: [USF-XSim-96] XSim completed. Design snapshot 'rlc_tb_behav' loaded. INFO: [USF-XSim-97] XSim simulation ran for 1000ns 
+// Tcl Message: launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:16 . Memory (MB): peak = 2682.273 ; gain = 5.352 
+// 'd' command handler elapsed time: 16 seconds
+dismissDialog("Run Simulation"); // e
+expandTree(RDIResource.WaveformNameTree_WAVEFORM_NAME_TREE, "[true, out[7:0]]", 1); // k
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 146 MB. Current time: 11/20/26, 6:45:37 PM EET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+expandTree(RDIResource.WaveformNameTree_WAVEFORM_NAME_TREE, "[true, in[7:0]]", 0); // k
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+selectTree(RDIResource.WaveformNameTree_WAVEFORM_NAME_TREE, "[true, in[7:0], [4]]", 4, false); // k
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+selectTree(RDIResource.WaveformNameTree_WAVEFORM_NAME_TREE, "[true, out[7:0], [4]]", 13, false); // k
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 122 MB. Current time: 11/20/26, 6:45:41 PM EET
+selectTree(RDIResource.WaveformNameTree_WAVEFORM_NAME_TREE, "[true, out[7:0], [3]]", 14, false); // k
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+selectTree(RDIResource.WaveformNameTree_WAVEFORM_NAME_TREE, "[true, out[7:0], [0]]", 17, false); // k
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 156 MB. Current time: 11/20/26, 6:45:45 PM EET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_SELECTED_WAVE_OBJECT_NAMES
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// Elapsed time: 10 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "shl8.sv", 5); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc.sv", 4); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "rlc_tb.sv", 6); // o
+selectCodeEditor("rlc_tb.sv", 292, 721); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:24m:15s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Untitled 2", 7); // o
+selectButton(PAResourceCommand.PACommandNames_SIMULATION_RELAUNCH, "simulation_relaunch"); // B
+// Run Command: PAResourceCommand.PACommandNames_SIMULATION_RELAUNCH
+// TclEventType: SIMULATION_MODEL_ABOUT_TO_CLOSE
+// Tcl Message: relaunch_sim 
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: SIMULATION_MODEL_RELOADED
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_CLEAR_CURRENT_LINE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: LAUNCH_SIM
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: Command: launch_simulation -step compile -simset sim_1 -mode behavioral 
+// Tcl Message: INFO: [Vivado 12-12493] Simulation top is 'rlc_tb' 
+// Tcl Message: INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' INFO: [SIM-utils-51] Simulation object is 'sim_1' INFO: [USF-XSim-2] XSim::Compile design INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' 
+// Tcl Message: "xvlog --incr --relax -L uvm -prj rlc_tb_vlog.prj" 
+// TclEventType: LAUNCH_SIM
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// Tcl Message: INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/rrc.sv" into library xil_defaultlib INFO: [VRFC 10-311] analyzing module rrc INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sim_1/new/rlc_tb.sv" into library xil_defaultlib INFO: [VRFC 10-311] analyzing module rlc_tb 
+// Tcl Message: INFO: [USF-XSim-69] 'compile' step finished in '2' seconds 
+// Tcl Message: Command: launch_simulation -step elaborate -simset sim_1 -mode behavioral 
+// Tcl Message: INFO: [Vivado 12-12493] Simulation top is 'rlc_tb' 
+// Tcl Message: INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' INFO: [SIM-utils-51] Simulation object is 'sim_1' INFO: [USF-XSim-3] XSim::Elaborate design INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.sim/sim_1/behav/xsim' 
+// Tcl Message: "xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot rlc_tb_behav xil_defaultlib.rlc_tb xil_defaultlib.glbl -log elaborate.log" 
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// Tcl Message: INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds 
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_MODEL_ABOUT_TO_CLOSE
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: SIMULATION_MODEL_RELOADED
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_DELETE_ALL_BREAKPOINTS
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_MOVE_CURSOR
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 120 MB. Current time: 11/20/26, 6:46:20 PM EET
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_CLEAR_CURRENT_LINE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_MOVE_CURSOR
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: SIMULATION_OBJECT_TREE_RESTORED
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// Tcl Message: Time resolution is 1 ps relaunch_xsim_kernel: Time (s): cpu = 00:00:01 ; elapsed = 00:00:13 . Memory (MB): peak = 2682.535 ; gain = 0.215 relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:17 . Memory (MB): peak = 2682.535 ; gain = 0.215 
+// 'a' command handler elapsed time: 17 seconds
+// Elapsed time: 17 seconds
+dismissDialog("Relaunch Simulation"); // b
+// Elapsed Time for: 'L.f': 01h:24m:35s
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// [GUI Memory]: 212 MB (+1895kb) [01:25:10]
+// Elapsed time: 12 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "shl8.sv", 5); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 0); // o
+selectCodeEditor("alu.sv", 110, 732); // ad
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 102, 741); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 58, 788); // ad
+selectCodeEditor("alu.sv", 166, 794); // ad
+selectCodeEditor("alu.sv", 217, 843); // ad
+selectCodeEditor("alu.sv", 168, 837); // ad
+selectCodeEditor("alu.sv", 186, 861); // ad
+selectCodeEditor("alu.sv", 283, 878); // ad
+selectCodeEditor("alu.sv", 182, 849); // ad
+selectCodeEditor("alu.sv", 182, 849, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 832, 588); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 319, 619); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:25m:13s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:25m:15s
+// Tcl Message: update_compile_order -fileset sources_1 
+selectCodeEditor("alu.sv", 280, 1085); // ad
+// Elapsed Time for: 'L.f': 01h:25m:17s
+// Elapsed Time for: 'L.f': 01h:25m:19s
+selectCodeEditor("alu.sv", 160, 1041); // ad
+selectCodeEditor("alu.sv", 160, 1041, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 504, 1038); // ad
+selectCodeEditor("alu.sv", 560, 1024); // ad
+selectCodeEditor("alu.sv", 834, 834); // ad
+selectCodeEditor("alu.sv", 846, 841); // ad
+selectCodeEditor("alu.sv", 983, 899); // ad
+selectCodeEditor("alu.sv", 881, 837); // ad
+selectCodeEditor("alu.sv", 881, 837, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 256, 1083); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 347, 1114); // ad
+selectCodeEditor("alu.sv", 221, 1072); // ad
+selectCodeEditor("alu.sv", 221, 1072, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 263, 1145); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 178, 245); // ad
+selectCodeEditor("alu.sv", 178, 245, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 307, 1154); // ad
+selectCodeEditor("alu.sv", 318, 1142); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 176, 759); // ad
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 376, 1141); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 418, 1165); // ad
+selectCodeEditor("alu.sv", 490, 1172); // ad
+selectCodeEditor("alu.sv", 152, 1115); // ad
+selectCodeEditor("alu.sv", 152, 1115, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 896, 309); // ad
+selectCodeEditor("alu.sv", 896, 314); // ad
+selectCodeEditor("alu.sv", 896, 314, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 154, 1011); // ad
+selectCodeEditor("alu.sv", 153, 1011, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 348, 1124); // ad
+selectCodeEditor("alu.sv", 231, 1084); // ad
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 208, 1082); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+typeControlKey(null, null, 'z');
+selectCodeEditor("alu.sv", 190, 1109); // ad
+selectCodeEditor("alu.sv", 297, 1139); // ad
+typeControlKey(null, null, 'z');
+selectCodeEditor("alu.sv", 291, 1140); // ad
+selectCodeEditor("alu.sv", 379, 1079); // ad
+selectCodeEditor("alu.sv", 403, 1157); // ad
+selectCodeEditor("alu.sv", 500, 1153); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:26m:47s
+selectCodeEditor("alu.sv", 353, 1227); // ad
+// Elapsed Time for: 'L.f': 01h:26m:49s
+// Elapsed time: 51 seconds
+selectCodeEditor("alu.sv", 202, 1153); // ad
+selectCodeEditor("alu.sv", 227, 816); // ad
+selectCodeEditor("alu.sv", 371, 866); // ad
+selectCodeEditor("alu.sv", 244, 890); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 264, 915); // ad
+selectCodeEditor("alu.sv", 450, 881); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:27m:53s
+// Elapsed Time for: 'L.f': 01h:27m:55s
+selectCodeEditor("alu.sv", 734, 792); // ad
+selectCodeEditor("alu.sv", 734, 792, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 853, 790); // ad
+selectCodeEditor("alu.sv", 832, 788); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 834, 790); // ad
+selectCodeEditor("alu.sv", 1130, 783); // ad
+selectCodeEditor("alu.sv", 853, 789); // ad
+selectCodeEditor("alu.sv", 845, 790); // ad
+selectCodeEditor("alu.sv", 1016, 797); // ad
+selectCodeEditor("alu.sv", 1055, 838); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:28m:13s
+selectCodeEditor("alu.sv", 265, 794); // ad
+// Elapsed Time for: 'L.f': 01h:28m:15s
+selectCodeEditor("alu.sv", 354, 784); // ad
+selectCodeEditor("alu.sv", 404, 797); // ad
+selectCodeEditor("alu.sv", 439, 794); // ad
+selectCodeEditor("alu.sv", 573, 792); // ad
+selectCodeEditor("alu.sv", 721, 789); // ad
+selectCodeEditor("alu.sv", 785, 794); // ad
+selectCodeEditor("alu.sv", 878, 793); // ad
+selectCodeEditor("alu.sv", 960, 792); // ad
+selectCodeEditor("alu.sv", 275, 780); // ad
+selectCodeEditor("alu.sv", 453, 844); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:28m:25s
+// Elapsed Time for: 'L.f': 01h:28m:27s
+// Elapsed time: 260 seconds
+selectCodeEditor("alu.sv", 669, 1110); // ad
+// Elapsed time: 15 seconds
+selectTab((HResource) null, (HResource) null, "Sources", 1); // aa
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0, true); // E - Node
+selectButton(PAResourceCommand.PACommandNames_ADD_SOURCES, "Sources_add_sources"); // B
+// Run Command: PAResourceCommand.PACommandNames_ADD_SOURCES
+selectRadioButton(PAResourceAtoD.AddSrcWizard_SPECIFY_HDL_NETLIST_BLOCK_DESIGN, "Add or create design sources"); // a
+selectButton("NEXT", "Next >"); // JButton
+selectButton(PAResourceQtoS.SrcChooserPanel_CREATE_FILE, "Create File"); // a
+selectComboBox(PAResourceAtoD.CreateSrcFileDialog_FILE_TYPE, "SystemVerilog", 2); // bd
+setText(PAResourceAtoD.CreateSrcFileDialog_FILE_NAME, "neg"); // Q
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+dismissDialog("Create Source File"); // m
+selectButton("FINISH", "Finish"); // JButton
+// 'f' command handler elapsed time: 17 seconds
+dismissDialog("Add Sources"); // c
+// Tcl Message: close [ open C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/neg.sv w ] 
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: add_files C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/neg.sv 
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+selectButton("OptionPane.button", "Yes"); // JButton
+// TclEventType: FILE_SET_CHANGE
+dismissDialog("Define Module"); // p
+// Elapsed Time for: 'L.f': 01h:33m:20s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:33m:22s
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed Time for: 'L.f': 01h:33m:24s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), INV8 : inv8 (inv8.sv)]", 4, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, alu (alu.sv), INV8 : inv8 (inv8.sv)]", 4, false, false, false, false, false, true); // E - Double Click
+// Elapsed Time for: 'L.f': 01h:33m:26s
+selectCodeEditor("inv8.sv", 261, 691); // ad
+typeControlKey((HResource) null, "inv8.sv", 'c'); // ad
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, neg (neg.sv)]", 10, false); // E
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, neg (neg.sv)]", 10, false, false, false, false, false, true); // E - Double Click
+selectCodeEditor("neg.sv", 154, 611); // ad
+typeControlKey((HResource) null, "neg.sv", 'v'); // ad
+selectCodeEditor("neg.sv", 189, 740); // ad
+selectCodeEditor("neg.sv", 434, 674); // ad
+selectCodeEditor("neg.sv", 422, 688); // ad
+selectCodeEditor("neg.sv", 232, 701); // ad
+selectCodeEditor("neg.sv", 227, 690); // ad
+// Elapsed time: 30 seconds
+selectCodeEditor("neg.sv", 364, 833); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:34m:22s
+// Elapsed Time for: 'L.f': 01h:34m:24s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "adder.sv", 1); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 0); // o
+selectCodeEditor("alu.sv", 175, 1039); // ad
+selectCodeEditor("alu.sv", 176, 1192); // ad
+selectCodeEditor("alu.sv", 312, 1173); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:34m:32s
+// Elapsed Time for: 'L.f': 01h:34m:34s
+selectCodeEditor("alu.sv", 253, 632); // ad
+selectCodeEditor("alu.sv", 123, 664); // ad
+selectCodeEditor("alu.sv", 115, 665); // ad
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 104, 663); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 82, 714); // ad
+selectCodeEditor("alu.sv", 158, 715); // ad
+typeControlKey(null, null, 'z');
+selectCodeEditor("alu.sv", 167, 706); // ad
+selectCodeEditor("alu.sv", 167, 708, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 412, 637); // ad
+selectCodeEditor("alu.sv", 350, 846); // ad
+selectCodeEditor("alu.sv", 193, 768); // ad
+selectCodeEditor("alu.sv", 189, 800); // ad
+selectCodeEditor("alu.sv", 187, 760); // ad
+selectCodeEditor("alu.sv", 467, 608); // ad
+selectCodeEditor("alu.sv", 179, 1072); // ad
+selectCodeEditor("alu.sv", 179, 1072, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 935, 470); // ad
+selectCodeEditor("alu.sv", 581, 495); // ad
+selectCodeEditor("alu.sv", 984, 575); // ad
+selectCodeEditor("alu.sv", 878, 637); // ad
+selectCodeEditor("alu.sv", 545, 481); // ad
+selectCodeEditor("alu.sv", 871, 483); // ad
+selectCodeEditor("alu.sv", 989, 454); // ad
+selectCodeEditor("alu.sv", 912, 468); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:35m:20s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'L.f': 01h:35m:22s
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed Time for: 'L.f': 01h:35m:24s
+// Elapsed Time for: 'L.f': 01h:35m:26s
+// Elapsed time: 42 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "neg.sv", 9); // o
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "alu.sv", 0); // o
+// Elapsed time: 15 seconds
+selectCodeEditor("alu.sv", 401, 1070); // ad
+selectCodeEditor("alu.sv", 278, 1074); // ad
+selectCodeEditor("alu.sv", 997, 563); // ad
+selectCodeEditor("alu.sv", 978, 550); // ad
+selectCodeEditor("alu.sv", 978, 550, false, false, false, false, true); // ad - Double Click
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 188, 1211); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 322, 1246); // ad
+selectCodeEditor("alu.sv", 209, 1194); // ad
+selectCodeEditor("alu.sv", 209, 1194, false, false, false, false, true); // ad - Double Click
+selectCodeEditor("alu.sv", 341, 1186); // ad
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 209, 1266); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+selectCodeEditor("alu.sv", 308, 1262); // ad
+selectCodeEditor("alu.sv", 672, 738); // ad
+typeControlKey((HResource) null, "alu.sv", 'c'); // ad
+selectCodeEditor("alu.sv", 228, 1274); // ad
+selectCodeEditor("alu.sv", 209, 1286); // ad
+typeControlKey((HResource) null, "alu.sv", 'v'); // ad
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+selectCodeEditor("alu.sv", 764, 1152); // ad
+// Elapsed Time for: 'L.f': 01h:36m:52s
+// Elapsed Time for: 'L.f': 01h:36m:54s
