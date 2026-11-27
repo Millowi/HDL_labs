@@ -25,5 +25,13 @@ module neg
     (input [n-1:0] in,
     output [n-1:0] out
     );
-    assign out = ~in + 1;
+
+    ripple_carry_adder #(n) NEGATE (
+        .A (~in), 
+        .B (1'b1),
+        .Cin (1'b0),
+        .Cout ( ),
+        .S (out)
+    );
+    
 endmodule

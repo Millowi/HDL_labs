@@ -28,12 +28,12 @@ module alu
     output [n-1:0] out,
     output c_out
     );
-    logic [3:0] add_r, sub_r, and_r, or_r, xor_r, inv_r, shl_r, shr_r, rlc_r, rrc_r, neg_r;
+    logic [3:0] add_r, sub_r, and_r, or_r, xor_r, inv_r, shl_r, shr_r, sal_r, sar_r, rlc_r, rrc_r, neg_r;
     logic add_c, sub_c, rlc_c, rrc_c;
     logic [n-1:0] result;
     
-    typedef enum logic [3:0] {ADD, SUB, SHIFT_AR_L, SHIFT_AR_R, RLC_A, RRC_A, FLIP_A, NEG_A} op;
-    typedef enum logic [1:0] {FLAG_C, FLAG_Z, FLAG_OV, FLAG_EQ} flags;
+    typedef enum logic [3:0] {ADD, SUB, AND_AB, OR_AB, XOR_AB, SHL, SHR, SHIFT_AR_L, SHIFT_AR_R, RLC_A, RRC_A, FLIP_A, NEG_A, ALU_PASS_A, ALU_PASS_B} op_t;
+    typedef enum logic [1:0] {FLAG_C, FLAG_Z, FLAG_OV, FLAG_EQ} flags_t;
     logic [3:0] flags_o, flags_i;
     
 
@@ -53,7 +53,7 @@ module alu
         .S (sub_r)
     );
 
-/*
+
     and8 AND8(
         .a (a),
         .b (b),
@@ -71,7 +71,7 @@ module alu
         .b (b),
         .out (xor_r)
     );
-    */
+
     inv8 #(8) INV8(
         .in (a),
         .out (inv_r)
@@ -90,6 +90,16 @@ module alu
     shr8 #(8) SHR8(
         .in (a),
         .out (shr_r)
+    );
+    
+    sal #(8) SAL(
+        .in (a),
+        .out (sal_r)
+    );
+
+    sar #(8) SAR(
+        .in (a),
+        .out (sar_r)
     );
     
     rlc #(8) RLC8(
@@ -120,12 +130,17 @@ module alu
                                    (result[n-1] != a[n-1]);
                 flags_o[FLAG_EQ] = (a == b);
             end
-            SHIFT_AR_L: begin
-                result = shl_r;
-            end
-            SHIFT_AR_R: begin
-                result = shr_r;
-            end
+            
+            AND_AB: result = and_r;
+            OR_AB:  result = or_r;
+            XOR_AB: result = xor_r;
+            
+            SHL: result = shl_r; 
+            SHR: result = shr_r; 
+            
+            SHIFT_AR_L: result = sal_r;
+            SHIFT_AR_R: result = sar_r;
+
             RLC_A: begin
                 result = rlc_r;
                 flags_o[FLAG_C]  = rlc_c;
@@ -134,14 +149,15 @@ module alu
                 result = rrc_r;
                 flags_o[FLAG_C]  = rrc_c;
             end
-            FLIP_A: begin
-                result = inv_r;
-            end
+
+            FLIP_A: result = inv_r;
             NEG_A: begin
                 result = neg_r;
                 flags_o[FLAG_OV] = (a[n-1] != b[n-1]) &&
                                    (result[n-1] != a[n-1]);
             end
+            ALU_PASS_A: result = a;
+            ALU_PASS_B: result = b;
 
             //...
         endcase
