@@ -3,10 +3,10 @@
 # SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
 # IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
 # SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
-# Start of session at: Thu Dec  3 11:35:12 2026
-# Process ID: 12828
+# Start of session at: Thu Dec  3 13:43:22 2026
+# Process ID: 1080
 # Current directory: C:/Users/akollj/Desktop/HDL_labs/CPU
-# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent2988 C:\Users\akollj\Desktop\HDL_labs\CPU\CPU.xpr
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent11840 C:\Users\akollj\Desktop\HDL_labs\CPU\CPU.xpr
 # Log file: C:/Users/akollj/Desktop/HDL_labs/CPU/vivado.log
 # Journal file: C:/Users/akollj/Desktop/HDL_labs/CPU\vivado.jou
 # Running On: ICT-50128K, OS: Windows, CPU Frequency: 2112 MHz, CPU Physical cores: 12, Host memory: 34013 MB
@@ -14,58 +14,30 @@
 start_gui
 open_project C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.xpr
 update_compile_order -fileset sources_1
-close [ open C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/cpu_top.sv w ]
-add_files C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/cpu_top.sv
-update_compile_order -fileset sources_1
-update_compile_order -fileset sources_1
-update_compile_order -fileset sources_1
-update_compile_order -fileset sources_1
-set_property SOURCE_SET sources_1 [get_filesets sim_1]
-close [ open C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sim_1/new/cpu_top_tb.sv w ]
-add_files -fileset sim_1 C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sim_1/new/cpu_top_tb.sv
-update_compile_order -fileset sim_1
 launch_simulation
-source rlc_tb.tcl
-# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
-set_property source_mgmt_mode None [current_project]
-set_property top cpu_top_tb [get_filesets sim_1]
-set_property top_lib xil_defaultlib [get_filesets sim_1]
-# Re-enabling previously disabled source management mode.
-set_property source_mgmt_mode All [current_project]
-update_compile_order -fileset sim_1
-close_sim
-launch_simulation
-launch_simulation
-launch_simulation
-launch_simulation
-launch_simulation
-launch_simulation
-launch_simulation
-source cpu_top_tb.tcl
-close_sim
-launch_simulation
-source cpu_top_tb.tcl
-run 10 us
-close_sim
-launch_simulation
+open_wave_config C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg
 source cpu_top_tb.tcl
 relaunch_sim
-close_sim
-launch_simulation
-source cpu_top_tb.tcl
-relaunch_sim
-close_sim
-launch_simulation
-source cpu_top_tb.tcl
-relaunch_sim
-relaunch_sim
-run 10 us
 relaunch_sim
 relaunch_sim
 relaunch_sim
 relaunch_sim
 relaunch_sim
 save_wave_config {C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg}
-add_files -fileset sim_1 -norecurse C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg
-set_property xsim.view C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg [get_filesets sim_1]
 close_sim
+launch_simulation
+open_wave_config C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg
+source cpu_top_tb.tcl
+relaunch_sim
+relaunch_sim
+run 10 us
+save_wave_config {C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg}
+relaunch_sim
+run 10 us
+relaunch_sim
+run 10 us
+save_wave_config {C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg}
+relaunch_sim
+run 10 us
+relaunch_sim
+run 10 us

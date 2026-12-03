@@ -32,12 +32,12 @@ module cpu_top_tb(
     );
 
     initial begin
-        #5;
+        #10;
         reset = 1;
-        #5;
+        #10;
         reset = 0;
         for (int i = 0; i <= 300; i++) begin
-            #5;
+            #20;
             clock = !clock;
         end
     end

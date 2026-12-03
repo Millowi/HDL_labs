@@ -48,7 +48,7 @@ module cpu(
     
                               
     typedef enum logic [3:0] {ADD, SUB, AND_AB, OR_AB, XOR_AB, SHL, SHR, SHIFT_AR_L, SHIFT_AR_R, RLC_A, RRC_A, FLIP_A, NEG_A, ALU_PASS_A, ALU_PASS_B} alu_op_t; // !!!!
-    typedef enum logic [2:0] {SRC_REG, SRC_MEM, SRC_DIR, SRC_ONE, SRC_ZERO, SRC_PC} b_src_t;
+    typedef enum logic [2:0] {SRC_ZERO, SRC_REG, SRC_MEM, SRC_DIR, SRC_ONE, SRC_PC} b_src_t;
     typedef enum logic [1:0] {DST_A, DST_R0, DST_R} dest_t;
     typedef enum logic {RD_A, RD_SP} rd_sel_t;
     
@@ -80,10 +80,55 @@ module cpu(
     
     
     // instruction fields, used by separate blocks
-    typedef enum logic [5:0] {Add_A_R, Add_A_Mem, Add_A_Dir, Sub_A_R, Sub_A_Mem, Sub_A_Dir, IncA, DecA, ShiftArithR, ShiftArithL, ShiftA_R, ShiftA_L, RRC, RLC, And_A_R, 
+   /* typedef enum logic [5:0] {Add_A_R, Add_A_Mem, Add_A_Dir, Sub_A_R, Sub_A_Mem, Sub_A_Dir, IncA, DecA, ShiftArithR, ShiftArithL, ShiftA_R, ShiftA_L, RRC, RLC, And_A_R, 
                               OR_A_R, XOR_A_R, FlipA, NegA, Jmp, JmpZ, JmpOV, JmpC, Jmp_rel, JmpEQ, ClearZ, ClearOV, ClearC, ClearACC, LoadPC, SavePC, Load_A_Mem, Store_A_Mem, 
-                              Load_R0_Dir, Load_R0_Mem, Load_A_R, Load_R_A, Load_Ind_A, PUSH, POP, NOP, HALT} opcode_t; // !!!! should rewrite
+                              Load_R0_Dir, Load_R0_Mem, Load_A_R, Load_R_A, Load_Ind_A, PUSH, POP, NOP, HALT} opcode_t; // !!!! should rewrite*/
+    typedef enum logic [5:0] {
+        Add_A_R     = 6'b000000,
+        Add_A_Mem   = 6'b000001,
+        Add_A_Dir   = 6'b000010,
+        Sub_A_R     = 6'b000011,
+        Sub_A_Mem   = 6'b000100,
+        Sub_A_Dir   = 6'b000101,
+        IncA        = 6'b000110,
+        DecA        = 6'b000111,
+        ShiftArithR = 6'b001000,
+        ShiftArithL = 6'b001001,
+        ShiftA_R    = 6'b001010,
+        ShiftA_L    = 6'b001011,
+        RRC         = 6'b001100,
+        RLC         = 6'b001101,
+        And_A_R     = 6'b001110,
+        OR_A_R      = 6'b001111,
+        XOR_A_R     = 6'b010000,
+        FlipA       = 6'b010001,
+        NegA        = 6'b010010,
+        Jmp         = 6'b010011,
+        JmpZ        = 6'b010100,
+        JmpOV       = 6'b010101,
+        JmpC        = 6'b010110,
+        Jmp_rel     = 6'b010111,
+        JmpEQ       = 6'b011000,
+        ClearZ      = 6'b011001,
+        ClearOV     = 6'b011010,
+        ClearC      = 6'b011011,
+        ClearACC    = 6'b011100,
+        LoadPC      = 6'b011101,
+        SavePC      = 6'b011110,
+        Load_A_Mem  = 6'b011111,
+        Store_A_Mem = 6'b100000,
+        Load_R0_Dir = 6'b100001,
+        Load_R0_Mem = 6'b100010,
+        Load_A_R    = 6'b100011,
+        Load_R_A    = 6'b100100,
+        Load_Ind_A  = 6'b100101,
+        PUSH        = 6'b111100,
+        POP         = 6'b111101,
+        NOP         = 6'b111110,
+        HALT        = 6'b111111
+    } opcode_t;
     opcode_t opcode;
+
     logic [7:0] operand;
     assign opcode  = opcode_t'(ir[13:8]);   // -> decoder, next PC
     assign operand = ir[7:0];               // -> B mux, addresses
@@ -165,9 +210,9 @@ module cpu(
             ShiftA_L:    alu_to_a(SHL, SRC_DIR, ctrl);
             RRC:         alu_to_a(RRC_A, SRC_DIR, ctrl);
             RLC:         alu_to_a(RLC_A, SRC_DIR, ctrl);
-            And_A_R:     alu_to_a(AND_AB, SRC_DIR, ctrl);
-            OR_A_R:      alu_to_a(OR_AB, SRC_DIR, ctrl);
-            XOR_A_R:     alu_to_a(XOR_AB, SRC_DIR, ctrl);
+            And_A_R:     alu_to_a(AND_AB, SRC_REG, ctrl);
+            OR_A_R:      alu_to_a(OR_AB, SRC_REG, ctrl);
+            XOR_A_R:     alu_to_a(XOR_AB, SRC_REG, ctrl);
             FlipA:       alu_to_a(FLIP_A, SRC_DIR, ctrl);
             NegA:        alu_to_a(NEG_A, SRC_DIR, ctrl);
             
@@ -214,8 +259,8 @@ module cpu(
     task automatic jump_if(input logic       cond,
                            input logic [7:0] target,
                            inout logic [7:0] next);
-        //if (cond) next = target;
-        if (cond) pc_target = target; //!!!!!!
+        if (cond) next = target;
+
     endtask
 
     always_comb begin : next_pc_logic

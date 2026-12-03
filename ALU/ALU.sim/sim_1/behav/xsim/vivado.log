@@ -34,3 +34,7 @@ INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2023.1/data/ip'.
 current_fileset: Time (s): cpu = 00:00:21 ; elapsed = 00:00:12 . Memory (MB): peak = 2475.656 ; gain = 371.508
 open_wave_database: Time (s): cpu = 00:00:22 ; elapsed = 00:00:13 . Memory (MB): peak = 2480.449 ; gain = 376.301
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Dec  3 13:27:25 2026...
