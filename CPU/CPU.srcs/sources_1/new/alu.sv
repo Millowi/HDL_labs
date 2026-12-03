@@ -22,32 +22,32 @@
 
 module alu
     #(parameter int n = 8)
-    (input [2:0] op_sel,
-    input [n-1:0] a,
-    input [n-1:0] b,
-    output [n-1:0] out,
-    output c_out
+    (input [3:0] op_sel,
+    input [n-1:0] op_a,
+    input [n-1:0] op_b,
+    output logic [n-1:0] result,
+    
+    input logic [3:0] flags_i,
+    output logic [3:0] flags_o
     );
-    logic [3:0] add_r, sub_r, and_r, or_r, xor_r, inv_r, shl_r, shr_r, sal_r, sar_r, rlc_r, rrc_r, neg_r;
+    logic [n-1:0] add_r, sub_r, and_r, or_r, xor_r, inv_r, shl_r, shr_r, sal_r, sar_r, rlc_r, rrc_r, neg_r;
     logic add_c, sub_c, rlc_c, rrc_c;
-    logic [n-1:0] result;
     
     typedef enum logic [3:0] {ADD, SUB, AND_AB, OR_AB, XOR_AB, SHL, SHR, SHIFT_AR_L, SHIFT_AR_R, RLC_A, RRC_A, FLIP_A, NEG_A, ALU_PASS_A, ALU_PASS_B} op_t;
     typedef enum logic [1:0] {FLAG_C, FLAG_Z, FLAG_OV, FLAG_EQ} flags_t;
-    logic [3:0] flags_o, flags_i;
     
 
     ripple_carry_adder #(8) ADD8 (
-        .A (a), 
-        .B (b),
+        .A (op_a), 
+        .B (op_b),
         .Cin (1'b0),
         .Cout (carry_add),
         .S (add_r)
     );
 
     substractor #(8) SUB8(
-        .A (a),
-        .B (b),
+        .A (op_a),
+        .B (op_b),
         .Cin (1'b1),
         .Cout (carry_sub),
         .S (sub_r)
@@ -55,61 +55,61 @@ module alu
 
 
     and8 AND8(
-        .a (a),
-        .b (b),
+        .a (op_a),
+        .b (op_b),
         .out (and_r)
     );
     
     or8 OR8(
-        .a (a),
-        .b (b),
+        .a (op_a),
+        .b (op_b),
         .out (or_r)
     );
     
     xor8 XOR8(
-        .a (a),
-        .b (b),
+        .a (op_a),
+        .b (op_b),
         .out (xor_r)
     );
 
     inv8 #(8) INV8(
-        .in (a),
+        .in (op_a),
         .out (inv_r)
     );
     
     neg #(8) neg8(
-        .in (a),
+        .in (op_a),
         .out (neg_r)
     );
 
     shl8 #(8) SHL8(
-        .in (a),
+        .in (op_a),
         .out (shl_r)
     );
 
     shr8 #(8) SHR8(
-        .in (a),
+        .in (op_a),
         .out (shr_r)
     );
     
     sal #(8) SAL(
-        .in (a),
+        .in (op_a),
         .out (sal_r)
     );
 
     sar #(8) SAR(
-        .in (a),
+        .in (op_a),
         .out (sar_r)
     );
     
     rlc #(8) RLC8(
-        .in (a),
+        .in (op_a),
         .out (rlc_r),
         .carry (rlc_c)
     );
     
     rrc #(8) RRC8(
-        .in (a),
+        .in (op_a),
         .out (rrc_r),
         .carry (rrc_c)
     );
@@ -120,15 +120,15 @@ module alu
             ADD: begin
                 result = add_r;
                 flags_o[FLAG_C]  = add_c;
-                flags_o[FLAG_OV] = (a[n-1] == b[n-1]) &&
-                                   (result[n-1] != a[n-1]);
+                flags_o[FLAG_OV] = (op_a[n-1] == op_b[n-1]) &&
+                                   (result[n-1] != op_a[n-1]);
             end
             SUB: begin
                 result = sub_r;
                 flags_o[FLAG_C]  = sub_c;    // 1 = no borrow
-                flags_o[FLAG_OV] = (a[n-1] != b[n-1]) &&
-                                   (result[n-1] != a[n-1]);
-                flags_o[FLAG_EQ] = (a == b);
+                flags_o[FLAG_OV] = (op_a[n-1] != op_b[n-1]) &&
+                                   (result[n-1] != op_a[n-1]);
+                flags_o[FLAG_EQ] = (op_a == op_b);
             end
             
             AND_AB: result = and_r;
@@ -153,19 +153,14 @@ module alu
             FLIP_A: result = inv_r;
             NEG_A: begin
                 result = neg_r;
-                flags_o[FLAG_OV] = (a[n-1] != b[n-1]) &&
-                                   (result[n-1] != a[n-1]);
+                flags_o[FLAG_OV] = (op_a[n-1] != op_b[n-1]) &&
+                                   (result[n-1] != op_a[n-1]);
             end
-            ALU_PASS_A: result = a;
-            ALU_PASS_B: result = b;
+            ALU_PASS_A: result = op_a;
+            ALU_PASS_B: result = op_b;
 
-            //...
         endcase
         flags_o[FLAG_Z] = (result == '0);
-        flags_i = flags_o;
     end
-    
-    assign out = result;
-
 endmodule
 

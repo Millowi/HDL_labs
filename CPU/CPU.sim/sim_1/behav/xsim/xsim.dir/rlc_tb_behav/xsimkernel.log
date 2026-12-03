@@ -1,4 +1,7 @@
-Running: xsim.dir/rlc_tb_behav/xsimk.exe -simmode gui -wdb rlc_tb_behav.wdb -simrunnum 0 -socket 61511
+Running: xsim.dir/rlc_tb_behav/xsimk.exe -simmode gui -wdb rlc_tb_behav.wdb -simrunnum 0 -socket 50527
 Design successfully loaded
-Design Loading Memory Usage: 10136 KB (Peak: 10136 KB)
-Design Loading CPU Usage: 77 ms
+Design Loading Memory Usage: 11092 KB (Peak: 11092 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 11472 KB (Peak: 11472 KB)
+Simulation CPU Usage: 46 ms

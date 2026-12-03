@@ -5,7 +5,7 @@
 // 
 // Create Date: 27.11.2026 16:22:14
 // Design Name: 
-// Module Name: CPU
+// Module Name: cpu
 // Project Name: 
 // Target Devices: 
 // Tool Versions: 
@@ -20,7 +20,7 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 
-module CPU(
+module cpu(
     input  logic        clk, rst,
     output logic [7:0]  instr_addr,   // to instruction memory
     input  logic [13:0] instr_data,   // from instruction memory
@@ -97,6 +97,7 @@ module CPU(
         logic     mem_we;     // data memory write
         logic     sp_inc;     // SP <- SP + 1
         logic     sp_dec;     // SP <- SP - 1
+        logic     wr_at_sp;     // !!!!!!!!!!!!!!!!!
         logic     halt;
     } ctrl_t;
     ctrl_t ctrl;
@@ -190,7 +191,7 @@ module CPU(
             Store_A_Mem: ctrl.mem_we = 1'b1;
             PUSH: begin
                 ctrl.mem_we = 1'b1;
-                dmem_wr_addr = sp; // !!!!!!!!!!!!!!!
+                ctrl.wr_at_sp = 1'b1; // !!!!!!!!!!!!!!!
                 ctrl.sp_inc = 1'b1;
             end
             POP: begin
@@ -213,7 +214,8 @@ module CPU(
     task automatic jump_if(input logic       cond,
                            input logic [7:0] target,
                            inout logic [7:0] next);
-        if (cond) next = target;
+        //if (cond) next = target;
+        if (cond) pc_target = target; //!!!!!!
     endtask
 
     always_comb begin : next_pc_logic
@@ -250,14 +252,14 @@ module CPU(
             op_b <= '0;
             res <= '0;
             pc_target <= '0;
-            pc_next <= '0;
+            //pc_next <= '0;
             //r <= '0;
             sp <= '0;
             flags <= '0;
             res_flags <= '0;
-            alu_flags <= '0;
-            alu_result <= '0;
-            b_value <= '0;
+            //alu_flags <= '0;
+            //alu_result <= '0;
+            //b_value <= '0;
         end else begin
             case (state)
                 FETCH:   ir <= instr_data;    // IR <- IM[PC]
@@ -285,4 +287,5 @@ module CPU(
     end : datapath_regs
 
     assign dmem_rw = (state == WRITEBACK) && ctrl.mem_we; //WRITEBACK
+    assign halted = ctrl.halt; // ???
 endmodule

@@ -1,15 +1,35 @@
 Vivado Simulator v2023.1
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
-Running: C:/Xilinx/Vivado/2023.1/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot rlc_tb_behav xil_defaultlib.rlc_tb xil_defaultlib.glbl -log elaborate.log 
+Running: C:/Xilinx/Vivado/2023.1/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot cpu_top_tb_behav xil_defaultlib.cpu_top_tb xil_defaultlib.glbl -log elaborate.log 
 Using 2 slave threads.
 Starting static elaboration
 Pass Through NonSizing Optimizer
 Completed static elaboration
 Starting simulation data flow analysis
+WARNING: [VRFC 10-2649] an enum variable may only be assigned the same enum typed variable or one of its values [C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sources_1/new/CPU.sv:88]
 Completed simulation data flow analysis
 Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.InstMem
+Compiling module xil_defaultlib.Mem
+Compiling module xil_defaultlib.half_adder
+Compiling module xil_defaultlib.full_adder
+Compiling module xil_defaultlib.ripple_carry_adder_default
+Compiling module xil_defaultlib.substractor_default
+Compiling module xil_defaultlib.and8
+Compiling module xil_defaultlib.or8
+Compiling module xil_defaultlib.xor8
+Compiling module xil_defaultlib.inv8
+Compiling module xil_defaultlib.neg
+Compiling module xil_defaultlib.shl8
+Compiling module xil_defaultlib.shr8
+Compiling module xil_defaultlib.sal
+Compiling module xil_defaultlib.sar
+Compiling module xil_defaultlib.rlc
 Compiling module xil_defaultlib.rrc
-Compiling module xil_defaultlib.rlc_tb
+Compiling module xil_defaultlib.alu
+Compiling module xil_defaultlib.cpu
+Compiling module xil_defaultlib.cpu_top
+Compiling module xil_defaultlib.cpu_top_tb
 Compiling module xil_defaultlib.glbl
-Built simulation snapshot rlc_tb_behav
+Built simulation snapshot cpu_top_tb_behav
