@@ -22,11 +22,12 @@
 
 module rrc
     #(parameter int n = 8)
-    (input [n-1:0] in,
-    output [n-1:0] out,
-    output carry
+    (input  [n-1:0] in,
+    input   c_in,
+    output  [n-1:0] out,
+    output  c_out
     );
     assign out[n-2:0] = in[n-1:1];
-    assign out[n-1] = in[0];
-    assign carry = in[0];
+    assign out[n-1] = c_in;
+    assign c_out = in[0];
 endmodule

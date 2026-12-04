@@ -26,5 +26,5 @@ module sal
     output [n-1:0] out
     );
     assign out[n-1:1] = in[n-2:0];
-    assign out[0] = in[0];
+    assign out[0] = 0;
 endmodule

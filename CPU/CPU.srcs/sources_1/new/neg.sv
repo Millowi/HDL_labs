@@ -28,7 +28,7 @@ module neg
 
     ripple_carry_adder #(n) NEGATE (
         .A (~in), 
-        .B ( ),
+        .B (0),
         .Cin (1'b1),
         .Cout ( ),
         .S (out)

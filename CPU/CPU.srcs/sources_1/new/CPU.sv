@@ -50,7 +50,7 @@ module cpu(
     typedef enum logic [3:0] {ADD, SUB, AND_AB, OR_AB, XOR_AB, SHL, SHR, SHIFT_AR_L, SHIFT_AR_R, RLC_A, RRC_A, FLIP_A, NEG_A, ALU_PASS_A, ALU_PASS_B} alu_op_t; // !!!!
     typedef enum logic [2:0] {SRC_ZERO, SRC_REG, SRC_MEM, SRC_DIR, SRC_ONE, SRC_PC} b_src_t;
     typedef enum logic [1:0] {DST_A, DST_R0, DST_R} dest_t;
-    typedef enum logic {RD_A, RD_SP} rd_sel_t;
+    typedef enum logic [1:0] {RD_MEM, RD_A, RD_SP} rd_sel_t;
     
     typedef enum logic [1:0] {FLAG_C, FLAG_Z, FLAG_OV, FLAG_EQ} flags_t; // ????
     
@@ -216,13 +216,10 @@ module cpu(
             FlipA:       alu_to_a(FLIP_A, SRC_DIR, ctrl);
             NegA:        alu_to_a(NEG_A, SRC_DIR, ctrl);
             
-            //jumps are done in other place I believe, okay no I need to put logic here too like pc = pc_next?, actually no, they are written alr
-            
             ClearZ:      flags[FLAG_Z] = 0;
             ClearOV:     flags[FLAG_OV] = 0;
             ClearC:      flags[FLAG_C] = 0;
             ClearACC:    a = 0;
-            LoadPC:      a = pc;
             SavePC:      move(SRC_PC, DST_A,  ctrl);
             Load_A_Mem:  move(SRC_MEM, DST_A,  ctrl);
             Load_R0_Dir: move(SRC_DIR, DST_R0, ctrl);

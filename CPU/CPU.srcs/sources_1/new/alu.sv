@@ -41,7 +41,7 @@ module alu
         .A (op_a), 
         .B (op_b),
         .Cin (1'b0),
-        .Cout (carry_add),
+        .Cout (add_c),
         .S (add_r)
     );
 
@@ -49,24 +49,23 @@ module alu
         .A (op_a),
         .B (op_b),
         .Cin (1'b1),
-        .Cout (carry_sub),
+        .Cout (sub_c),
         .S (sub_r)
     );
 
-
-    and8 AND8(
+    and8 #(8) AND8(
         .a (op_a),
         .b (op_b),
         .out (and_r)
     );
     
-    or8 OR8(
+    or8 #(8) OR8(
         .a (op_a),
         .b (op_b),
         .out (or_r)
     );
     
-    xor8 XOR8(
+    xor8 #(8) XOR8(
         .a (op_a),
         .b (op_b),
         .out (xor_r)
@@ -77,7 +76,7 @@ module alu
         .out (inv_r)
     );
     
-    neg #(8) neg8(
+    neg #(8) NEG8(
         .in (op_a),
         .out (neg_r)
     );
@@ -92,26 +91,28 @@ module alu
         .out (shr_r)
     );
     
-    sal #(8) SAL(
+    sal #(8) SAL8(
         .in (op_a),
         .out (sal_r)
     );
 
-    sar #(8) SAR(
+    sar #(8) SAR8(
         .in (op_a),
         .out (sar_r)
     );
     
     rlc #(8) RLC8(
         .in (op_a),
+        .c_in (flags_i[FLAG_C]),
         .out (rlc_r),
-        .carry (rlc_c)
+        .c_out (rlc_c)
     );
     
     rrc #(8) RRC8(
         .in (op_a),
+        .c_in (flags_i[FLAG_C]),
         .out (rrc_r),
-        .carry (rrc_c)
+        .c_out (rrc_c)
     );
 
     always_comb begin
@@ -153,8 +154,7 @@ module alu
             FLIP_A: result = inv_r;
             NEG_A: begin
                 result = neg_r;
-                flags_o[FLAG_OV] = (op_a[n-1] != op_b[n-1]) &&
-                                   (result[n-1] != op_a[n-1]);
+                flags_o[FLAG_OV] = (op_a[n-1] == result[n-1] != '0);
             end
             ALU_PASS_A: result = op_a;
             ALU_PASS_B: result = op_b;
