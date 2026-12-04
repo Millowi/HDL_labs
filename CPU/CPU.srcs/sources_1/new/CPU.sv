@@ -295,7 +295,7 @@ module cpu(
             res <= '0;
             pc_target <= '0;
             //pc_next <= '0;
-            //r <= '0;
+            r <= '{default: '0};
             sp <= '0;
             flags <= '0;
             res_flags <= '0;

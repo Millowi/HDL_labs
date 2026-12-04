@@ -3921,3 +3921,7 @@ INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
 Time resolution is 1 ps
 relaunch_xsim_kernel: Time (s): cpu = 00:00:00 ; elapsed = 00:00:12 . Memory (MB): peak = 3759.434 ; gain = 0.000
 relaunch_sim: Time (s): cpu = 00:00:00 ; elapsed = 00:00:17 . Memory (MB): peak = 3759.434 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Fri Dec  4 20:33:41 2026...
