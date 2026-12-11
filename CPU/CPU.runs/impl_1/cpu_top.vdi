@@ -1,0 +1,63 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Fri Dec 11 16:20:01 2026
+# Process ID: 8808
+# Current directory: C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.runs/impl_1
+# Command line: vivado.exe -log cpu_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source cpu_top.tcl -notrace
+# Log file: C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.runs/impl_1/cpu_top.vdi
+# Journal file: C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.runs/impl_1\vivado.jou
+# Running On: ICT-50103K, OS: Windows, CPU Frequency: 2112 MHz, CPU Physical cores: 12, Host memory: 34013 MB
+#-----------------------------------------------------------
+source cpu_top.tcl -notrace
+Command: link_design -top cpu_top -part xc7a100tcsg324-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1893.875 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 421 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'cpu_top' is not ideal for floorplanning, since the cellview 'Mem' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-479] Netlist was created with Vivado 2023.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [C:/Users/akollj/Desktop/HDL_labs/CPU/Nexys4DDR_Master.xdc]
+Finished Parsing XDC File [C:/Users/akollj/Desktop/HDL_labs/CPU/Nexys4DDR_Master.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2031.723 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+7 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:04 ; elapsed = 00:00:32 . Memory (MB): peak = 2035.719 ; gain = 561.574
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a100t'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+ERROR: [DRC MDRV-1] Multiple Driver Nets: Net CPU/Q[0] has multiple drivers: CPU/a_reg[0]/Q, and CPU/a_reg[0]__0/Q.
+ERROR: [DRC MDRV-1] Multiple Driver Nets: Net CPU/Q[1] has multiple drivers: CPU/a_reg[1]/Q, and CPU/a_reg[1]__0/Q.
+ERROR: [DRC MDRV-1] Multiple Driver Nets: Net CPU/Q[2] has multiple drivers: CPU/a_reg[2]/Q, and CPU/a_reg[2]__0/Q.
+ERROR: [DRC MDRV-1] Multiple Driver Nets: Net CPU/Q[3] has multiple drivers: CPU/a_reg[3]__0/Q, and CPU/a_reg[3]/Q.
+ERROR: [DRC MDRV-1] Multiple Driver Nets: Net CPU/Q[4] has multiple drivers: CPU/a_reg[4]__0/Q, and CPU/a_reg[4]/Q.
+ERROR: [DRC MDRV-1] Multiple Driver Nets: Net CPU/Q[5] has multiple drivers: CPU/a_reg[5]/Q, and CPU/a_reg[5]__0/Q.
+ERROR: [DRC MDRV-1] Multiple Driver Nets: Net CPU/Q[6] has multiple drivers: CPU/a_reg[6]/Q, and CPU/a_reg[6]__0/Q.
+ERROR: [DRC MDRV-1] Multiple Driver Nets: Net CPU/Q[7] has multiple drivers: CPU/a_reg[7]__0/Q, and CPU/a_reg[7]/Q.
+ERROR: [DRC MDRV-1] Multiple Driver Nets: Net CPU/flags[0] has multiple drivers: CPU/flags_reg[0]__0/Q, and CPU/flags_reg[0]/Q.
+ERROR: [DRC MDRV-1] Multiple Driver Nets: Net CPU/flags[1] has multiple drivers: CPU/flags_reg[1]/Q, and CPU/flags_reg[1]__0/Q.
+ERROR: [DRC MDRV-1] Multiple Driver Nets: Net CPU/flags[2] has multiple drivers: CPU/flags_reg[2]__0/Q, and CPU/flags_reg[2]/Q.
+INFO: [Project 1-461] DRC finished with 11 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+ERROR: [Vivado_Tcl 4-78] Error(s) found during DRC. Opt_design not run.
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.536 . Memory (MB): peak = 2054.688 ; gain = 18.969
+INFO: [Common 17-83] Releasing license: Implementation
+12 Infos, 1 Warnings, 0 Critical Warnings and 12 Errors encountered.
+opt_design failed
+ERROR: [Common 17-39] 'opt_design' failed due to earlier errors.
+
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 11 16:20:41 2026...

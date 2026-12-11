@@ -25,7 +25,7 @@ module cpu_top_tb;
     logic rst, halted;
     int   errors = 0;
     
-    cpu_top dut (.clk(clk), .rst(rst), .halted(halted));
+    cpu_top dut (.CLK100MHZ(clk), .rst(rst), .halted(halted));
     
     always #5 clk = ~clk;          // 100 MHz clock
     

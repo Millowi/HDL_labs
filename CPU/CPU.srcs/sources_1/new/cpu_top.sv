@@ -21,7 +21,7 @@
 
 
 module cpu_top(
-    input  logic clk, rst,
+    input  logic CLK100MHZ, rst,
     output logic halted);
     
     logic [7:0] instr_addr, rd_addr, wdata, wr_addr, rdata;
@@ -36,13 +36,13 @@ module cpu_top(
         .RdAddress  (rd_addr),
         .Data_in    (wdata),
         .WrtAddress (wr_addr),
-        .clk        (clk),
+        .clk        (CLK100MHZ),
         .RW         (rw),
         .rst        (rst),
         .Data_Out   (rdata));
     
     cpu CPU (
-        .clk            (clk), 
+        .clk            (CLK100MHZ), 
         .rst            (rst),
         .instr_addr     (instr_addr),
         .instr_data     (instr_data),

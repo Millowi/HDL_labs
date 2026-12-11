@@ -3,10 +3,10 @@
 # SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
 # IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
 # SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
-# Start of session at: Fri Dec  4 16:13:20 2026
-# Process ID: 20460
+# Start of session at: Fri Dec 11 14:09:11 2026
+# Process ID: 19232
 # Current directory: C:/Users/akollj/Desktop/HDL_labs/CPU
-# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent7092 C:\Users\akollj\Desktop\HDL_labs\CPU\CPU.xpr
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent19156 C:\Users\akollj\Desktop\HDL_labs\CPU\CPU.xpr
 # Log file: C:/Users/akollj/Desktop/HDL_labs/CPU/vivado.log
 # Journal file: C:/Users/akollj/Desktop/HDL_labs/CPU\vivado.jou
 # Running On: ICT-50103K, OS: Windows, CPU Frequency: 2112 MHz, CPU Physical cores: 12, Host memory: 34013 MB
@@ -14,30 +14,6 @@
 start_gui
 open_project C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.xpr
 update_compile_order -fileset sources_1
-launch_simulation
-open_wave_config C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg
-source cpu_top_tb.tcl
-run 10 us
-set_property SOURCE_SET sources_1 [get_filesets sim_1]
-close [ open C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sim_1/new/neg_tb.sv w ]
-add_files -fileset sim_1 C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sim_1/new/neg_tb.sv
-update_compile_order -fileset sim_1
-relaunch_sim
-run 10 us
-# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
-set_property source_mgmt_mode None [current_project]
-set_property top neg_tb [get_filesets sim_1]
-set_property top_lib xil_defaultlib [get_filesets sim_1]
-# Re-enabling previously disabled source management mode.
-set_property source_mgmt_mode All [current_project]
-update_compile_order -fileset sim_1
-launch_simulation
-close_sim
-launch_simulation
-open_wave_config C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg
-source neg_tb.tcl
-relaunch_sim
-relaunch_sim
 # Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
 set_property source_mgmt_mode None [current_project]
 set_property top cpu_top_tb [get_filesets sim_1]
@@ -45,33 +21,42 @@ set_property top_lib xil_defaultlib [get_filesets sim_1]
 # Re-enabling previously disabled source management mode.
 set_property source_mgmt_mode All [current_project]
 update_compile_order -fileset sim_1
-close_sim
 launch_simulation
 open_wave_config C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg
 source cpu_top_tb.tcl
+launch_runs impl_1 -to_step write_bitstream -jobs 20
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 20
+wait_on_run impl_1
+file mkdir C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/constrs_1
+add_files -fileset constrs_1 -norecurse C:/Users/akollj/Desktop/HDL_labs/CPU/Nexys4DDR_Master.xdc
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 20
+wait_on_run impl_1
+run 10 us
+run 10 us
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+run 10 us
 run 10 us
 relaunch_sim
 run 10 us
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 20
+wait_on_run impl_1
+reset_run synth_1
+launch_runs synth_1 -jobs 20
+wait_on_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 20
+wait_on_run impl_1
 relaunch_sim
-run 10 us
 relaunch_sim
+save_wave_config {C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg}
 run 10 us
 save_wave_config {C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg}
-save_wave_config {C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg}
-close_sim
-launch_simulation
-open_wave_config C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg
-source cpu_top_tb.tcl
-run all
-relaunch_sim
-relaunch_sim
-run 10 us
-relaunch_sim
-run 10 us
-set_property SOURCE_SET sources_1 [get_filesets sim_1]
-close [ open C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sim_1/new/alu_tb.sv w ]
-add_files -fileset sim_1 C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.srcs/sim_1/new/alu_tb.sv
-update_compile_order -fileset sim_1
 # Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
 set_property source_mgmt_mode None [current_project]
 set_property top alu_tb [get_filesets sim_1]
@@ -79,13 +64,8 @@ set_property top_lib xil_defaultlib [get_filesets sim_1]
 # Re-enabling previously disabled source management mode.
 set_property source_mgmt_mode All [current_project]
 update_compile_order -fileset sim_1
+launch_simulation
 close_sim
-launch_simulation
-close_project
-open_project C:/Users/akollj/Desktop/HDL_labs/CPU/CPU.xpr
-update_compile_order -fileset sources_1
-launch_simulation
-launch_simulation
 launch_simulation
 open_wave_config C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg
 source alu_tb.tcl
@@ -93,8 +73,10 @@ relaunch_sim
 relaunch_sim
 relaunch_sim
 relaunch_sim
-relaunch_sim
-relaunch_sim
+close_sim
+launch_simulation
+open_wave_config C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg
+source alu_tb.tcl
 # Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
 set_property source_mgmt_mode None [current_project]
 set_property top cpu_top_tb [get_filesets sim_1]
@@ -108,43 +90,4 @@ open_wave_config C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg
 source cpu_top_tb.tcl
 run 10 us
 save_wave_config {C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg}
-update_compile_order -fileset sim_1
-update_compile_order -fileset sim_1
-relaunch_sim
-close_sim
-launch_simulation
-launch_simulation
-open_wave_config C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg
-source cpu_top_tb.tcl
-relaunch_sim
-relaunch_sim
-run 10 us
-relaunch_sim
-run 10 us
-save_wave_config {C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg}
-# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
-set_property source_mgmt_mode None [current_project]
-set_property top alu_tb [get_filesets sim_1]
-set_property top_lib xil_defaultlib [get_filesets sim_1]
-# Re-enabling previously disabled source management mode.
-set_property source_mgmt_mode All [current_project]
-update_compile_order -fileset sim_1
-close_sim
-launch_simulation
-open_wave_config C:/Users/akollj/Desktop/HDL_labs/CPU/cpu_top_tb_behav.wcfg
-source alu_tb.tcl
-relaunch_sim
-run 10 us
-relaunch_sim
-relaunch_sim
-relaunch_sim
-relaunch_sim
-relaunch_sim
-relaunch_sim
-relaunch_sim
-relaunch_sim
-relaunch_sim
-relaunch_sim
-relaunch_sim
-relaunch_sim
 close_sim
